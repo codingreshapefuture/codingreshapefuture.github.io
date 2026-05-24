@@ -22,16 +22,20 @@
     <!-- Floating Glass Navigation Bar -->
     <nav class="navbar" id="navbar">
         <div class="container">
-            <div class="logo-group">
-                <a href="#home" class="logo-text">CRF<span>.</span></a>
-                <span class="logo-sub">Coding Reshape Future</span>
+            <div class="logo-group" style="display: flex; align-items: center; gap: 0.75rem;">
+                <img src="./icon.png" alt="CRF Logo" class="logo-img">
+                <div style="display: flex; flex-direction: column;">
+                    <a href="#home" class="logo-text" style="font-size: 1.3rem; line-height: 1.1; letter-spacing: 0.5px;">CRF <span class="text-gradient">NETWORK</span></a>
+                    <span class="logo-sub" style="font-size: 0.65rem; color: var(--text-muted); font-weight: 500;">Coding Reshape Future</span>
+                </div>
             </div>
 
             <div class="nav-links" id="nav-links">
                 <a href="#home" class="nav-link active">Trang Chủ</a>
                 <a href="#about" class="nav-link">Giới Thiệu</a>
+                <a href="#ecosystem" class="nav-link">Hệ Sinh Thái</a>
                 <a href="#manifesto" class="nav-link">Lời Ngỏ</a>
-                <a href="#comparison" class="nav-link">Giải Pháp</a>
+                <a href="#courses" class="nav-link">Khóa Học</a>
                 <a href="#team" class="nav-link">Mảnh Ghép</a>
                 <a href="#contact" class="nav-link">Đồng Hành</a>
             </div>
@@ -47,9 +51,12 @@
         <div class="container">
             <div class="hero-grid">
                 <div class="hero-content reveal">
-                    <span class="badge">Ecosystem & Community Brand</span>
-                    <h1 class="hero-title">Kiến Tạo Tương Lai <span>Công Nghệ</span> Cộng Hưởng</h1>
+                    <span class="badge" style="background: rgba(98, 196, 49, 0.1); color: var(--primary); border: 1px solid rgba(98, 196, 49, 0.2);">HỆ SINH THÁI CỘNG HƯỞNG CRF</span>
+                    <h1 class="hero-title">Kiến Tạo Tương Lai <span class="text-gradient">Công Nghệ</span> Cộng Hưởng</h1>
                     <p class="hero-description">Chúng tôi cung cấp hệ sinh thái, bệ phóng thương hiệu cộng đồng và giải pháp hỗ trợ toàn diện giúp lập trình viên và chuyên gia IT khẳng định vị thế độc bản.</p>
+                    <div class="hero-slogan" style="border-left: 2px solid var(--primary); padding-left: 1rem; margin: 1.5rem 0; font-style: italic; color: var(--text-secondary); font-size: 0.95rem;">
+                        "Chỉ cần bạn có nhiệt huyết và sẵn lòng cháy hết mình với đam mê, lập trình có thể thay đổi cả thế giới."
+                    </div>
                     <div class="hero-actions">
                         <a href="#contact" class="btn btn-primary">Tham Gia Ngay <i class="fa-solid fa-arrow-right"></i></a>
                         <a href="#manifesto" class="btn btn-secondary">Đọc Lời Ngỏ</a>
@@ -61,20 +68,20 @@
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="floating-icon">
                             <defs>
                                 <linearGradient id="glow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#10b981" stop-opacity="0.8" />
-                                    <stop offset="100%" stop-color="#059669" stop-opacity="0.2" />
+                                    <stop offset="0%" stop-color="#62c431" stop-opacity="0.8" />
+                                    <stop offset="100%" stop-color="#7f1ddb" stop-opacity="0.3" />
                                 </linearGradient>
                             </defs>
                             <circle cx="100" cy="100" r="80" fill="none" stroke="url(#glow-grad)" stroke-width="1.5" stroke-dasharray="4,4"></circle>
-                            <circle cx="100" cy="100" r="60" fill="none" stroke="#10b981" stroke-opacity="0.2" stroke-width="1"></circle>
-                            <g fill="none" stroke="#10b981" stroke-opacity="0.6" stroke-width="1">
-                                <path d="M40,70 Q100,20 160,70"></path>
-                                <path d="M40,130 Q100,180 160,130"></path>
-                                <path d="M70,40 Q20,100 70,160"></path>
-                                <path d="M130,40 Q180,100 130,160"></path>
+                            <circle cx="100" cy="100" r="60" fill="none" stroke="#62c431" stroke-opacity="0.2" stroke-width="1"></circle>
+                            <g fill="none" stroke="#62c431" stroke-opacity="0.6" stroke-width="1">
+                                <path d="M40,70 Q100,20 160,70" stroke="#7f1ddb"></path>
+                                <path d="M40,130 Q100,180 160,130" stroke="#62c431"></path>
+                                <path d="M70,40 Q20,100 70,160" stroke="#62c431"></path>
+                                <path d="M130,40 Q180,100 130,160" stroke="#7f1ddb"></path>
                             </g>
                             <image href="./icon.png" x="65" y="65" width="70" height="70"></image>
-                            <circle cx="100" cy="100" r="35" fill="rgba(16, 185, 129, 0.05)" stroke="#10b981" stroke-width="0.5"></circle>
+                            <circle cx="100" cy="100" r="35" fill="rgba(98, 196, 49, 0.05)" stroke="#62c431" stroke-width="0.5"></circle>
                         </svg>
                     </div>
                 </div>
@@ -87,46 +94,119 @@
         <div class="container">
             <div class="section-title-wrapper reveal">
                 <h2 class="section-title">Về Chúng Tôi</h2>
-                <p class="section-subtitle">Coding Reshape Future (CRF) nỗ lực tạo dựng một môi trường phát triển toàn diện, chia sẻ tri thức công nghệ vững vàng.</p>
+                <p class="section-subtitle">Coding Reshape Future (CRF) nỗ lực tạo dựng một môi trường phát triển toàn diện, chia sẻ tri thức công nghệ vững vàng cho cộng đồng.</p>
                 <div class="accent-line"></div>
             </div>
 
             <div class="about-grid">
                 <div class="reveal">
-                    <h3 style="font-size: 1.8rem; margin-bottom: 1.5rem; color: var(--text-primary);">Sứ Mệnh & Tầm Nhìn</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem;">
-                        Chúng tôi cống hiến để mang lại nền tảng lập trình vững chắc nhất cho thế hệ trẻ. Thông qua môi trường học tập tích hợp, các lập trình viên có thể vừa trau dồi tri thức vừa hỗ trợ phát triển lẫn nhau.
+                    <h3 style="font-size: 1.8rem; margin-bottom: 1.5rem; color: var(--text-primary);">Chúng Tôi Là Ai?</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.02rem; line-height: 1.6;">
+                        Công ty TNHH Coding Reshape Future (CRF) là một tổ chức phi lợi nhuận, đa lĩnh vực, hướng tới cộng đồng. Chúng tôi cung cấp các giải pháp công nghệ, giáo dục và hỗ trợ miễn phí cho những người mới bắt đầu, những người trái ngành hoặc đang gặp khó khăn trong lĩnh vực Công nghệ thông tin.
                     </p>
-                    <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.05rem;">
-                        Đến năm 2026, hành trình bền bỉ vì cộng đồng CNTT đã giúp CRF tích lũy nguồn tri thức sâu sắc và mạng lưới đối tác rộng lớn, biến đây thành bệ đỡ vững chắc cho các cá nhân tỏa sáng.
-                    </p>
-                    <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
-                        <a href="https://education.crfnetwork.com/" target="_blank" class="service-link"><i class="fa-solid fa-graduation-cap"></i> Nền Tảng Học Tập</a>
-                        <a href="https://blog.crfnetwork.com/" target="_blank" class="service-link"><i class="fa-solid fa-book-open"></i> Trang Kỹ Thuật</a>
+                    <div style="display: flex; gap: 2rem; flex-wrap: wrap; margin-top: 1.5rem;">
+                        <a href="https://education.crfnetwork.com/" target="_blank" class="service-link"><i class="fa-solid fa-graduation-cap" style="color: var(--primary);"></i> CRF Education</a>
+                        <a href="https://blog.crfnetwork.com/" target="_blank" class="service-link"><i class="fa-solid fa-book-open" style="color: var(--primary);"></i> CRF Blogger</a>
                     </div>
                 </div>
 
-                <div class="about-features reveal">
-                    <div class="feature-box">
-                        <div class="feature-icon"><i class="fa-solid fa-code"></i></div>
-                        <h4>Chuyên Môn IT</h4>
-                        <p>Đào tạo, định hướng chuyên sâu về lập trình và giải pháp công nghệ.</p>
+                <div class="about-features reveal" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem;">
+                    <div class="feature-box" style="margin-bottom: 0;">
+                        <div class="feature-icon" style="background: rgba(98, 196, 49, 0.1); color: var(--primary);"><i class="fa-solid fa-eye"></i></div>
+                        <h4>Tầm Nhìn</h4>
+                        <p style="font-size: 0.88rem; line-height: 1.5;">Khao khát tổng hợp và chia sẻ kiến thức công nghệ, lập trình, bảo mật và pre-IT hữu ích, giúp thế hệ trẻ vững bước theo đuổi đam mê.</p>
                     </div>
-                    <div class="feature-box">
-                        <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
-                        <h4>Kết Nối Cộng Đồng</h4>
-                        <p>Mạng lưới kết nối hỗ trợ học viên từ xuất phát điểm đến doanh nghiệp.</p>
+                    <div class="feature-box" style="margin-bottom: 0;">
+                        <div class="feature-icon" style="background: rgba(127, 29, 219, 0.1); color: #c084fc;"><i class="fa-solid fa-bullseye"></i></div>
+                        <h4>Sứ Mệnh</h4>
+                        <p style="font-size: 0.88rem; line-height: 1.5;">Xây dựng nền tảng lập trình tốt nhất cho giới trẻ qua mô hình học tập kết hợp (blended learning) và hệ thống kiến thức chính xác, hiệu quả.</p>
                     </div>
-                    <div class="feature-box">
-                        <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
-                        <h4>Hợp Tác Chiến Lược</h4>
-                        <p>Đồng hành cùng các đối tác lớn thúc đẩy truyền thông thương hiệu.</p>
-                    </div>
-                    <div class="feature-box">
-                        <div class="feature-icon"><i class="fa-solid fa-rocket"></i></div>
-                        <h4>Bệ Phóng Sự Nghiệp</h4>
-                        <p>Nâng bước tài năng công nghệ từ im lặng bước ra sân khấu lớn.</p>
-                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecosystem Section -->
+    <section id="ecosystem" class="section">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <span class="badge" style="background: rgba(127, 29, 219, 0.1); color: #c084fc; border: 1px solid rgba(127, 29, 219, 0.2);">CRF ECOSYSTEM MAP</span>
+                <h2 class="section-title">Hệ Sinh Thái Đa Nền Tảng</h2>
+                <p class="section-subtitle">Chúng tôi vận hành trên nhiều kênh số để xây dựng môi trường học tập, kết nối và hỗ trợ cộng đồng CNTT toàn diện nhất.</p>
+                <div class="accent-line"></div>
+            </div>
+
+            <div class="ecosystem-grid reveal">
+                <!-- Node 1: Youtube -->
+                <div class="ecosystem-node">
+                    <span class="ecosystem-badge">23k+ Subs</span>
+                    <div class="ecosystem-icon"><i class="fa-brands fa-youtube"></i></div>
+                    <h4>CRF YouTube</h4>
+                    <p>Lộ trình học lập trình (Python, C++, Web), kiến thức mạng, bảo mật và thủ thuật công nghệ thực chiến.</p>
+                    <a href="https://www.youtube.com/@CodingReshapeFuture/" target="_blank" class="ecosystem-link">Truy cập kênh <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Node 2: Facebook Group -->
+                <div class="ecosystem-node">
+                    <span class="ecosystem-badge">260k+ Members</span>
+                    <div class="ecosystem-icon"><i class="fa-solid fa-users"></i></div>
+                    <h4>Facebook Group</h4>
+                    <p>Giải đáp thắc mắc kỹ thuật, định hướng nghề nghiệp và chia sẻ tài liệu học tập CNTT miễn phí.</p>
+                    <a href="https://www.facebook.com/groups/itforbeginners" target="_blank" class="ecosystem-link">Tham gia nhóm <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Node 3: Technical Blog -->
+                <div class="ecosystem-node">
+                    <span class="ecosystem-badge">2k+ Members</span>
+                    <div class="ecosystem-icon"><i class="fa-solid fa-blog"></i></div>
+                    <h4>Technical Blog</h4>
+                    <p>Bài viết học thuật chuyên sâu về bảo mật (CEH), Linux, Windows, Cloud và AI từ các chuyên gia.</p>
+                    <a href="https://blog.crfnetwork.com/" target="_blank" class="ecosystem-link">Đọc bài viết <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Node 4: CRF Education -->
+                <div class="ecosystem-node">
+                    <span class="ecosystem-badge">Project-Based</span>
+                    <div class="ecosystem-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h4>CRF Education</h4>
+                    <p>Đào tạo trực tuyến ngắn hạn thực chiến, xây dựng Portfolio và hệ thống cấp chứng chỉ uy tín.</p>
+                    <a href="https://education.crfnetwork.com/" target="_blank" class="ecosystem-link">Khám phá học viện <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Node 5: Github -->
+                <div class="ecosystem-node">
+                    <span class="ecosystem-badge">Open Source</span>
+                    <div class="ecosystem-icon"><i class="fa-brands fa-github"></i></div>
+                    <h4>GitHub Org</h4>
+                    <p>Kho mã nguồn mở chứa các dự án mẫu, lab thực hành bảo mật và công cụ hữu ích cho nhà phát triển.</p>
+                    <a href="https://github.com/codingreshapefuture" target="_blank" class="ecosystem-link">Xem mã nguồn <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Node 6: Fanpage -->
+                <div class="ecosystem-node">
+                    <span class="ecosystem-badge">Official News</span>
+                    <div class="ecosystem-icon"><i class="fa-brands fa-square-facebook"></i></div>
+                    <h4>CRF Fanpage</h4>
+                    <p>Cập nhật tin tức sự kiện mới nhất, các chương trình hỗ trợ cộng đồng sinh viên công nghệ.</p>
+                    <a href="https://www.facebook.com/codingreshapefuture/" target="_blank" class="ecosystem-link">Theo dõi ngay <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Node 7: TikTok -->
+                <div class="ecosystem-node">
+                    <span class="ecosystem-badge">Gen Z Media</span>
+                    <div class="ecosystem-icon"><i class="fa-brands fa-tiktok"></i></div>
+                    <h4>CRF TikTok</h4>
+                    <p>Chia sẻ mẹo vặt máy tính, kiến thức lập trình ngắn gọn dưới dạng video dễ tiếp cận cho giới trẻ.</p>
+                    <a href="https://www.tiktok.com/@codingreshapefuture" target="_blank" class="ecosystem-link">Xem video <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Node 8: LinkedIn -->
+                <div class="ecosystem-node">
+                    <span class="ecosystem-badge">B2B Network</span>
+                    <div class="ecosystem-icon"><i class="fa-brands fa-linkedin"></i></div>
+                    <h4>CRF LinkedIn</h4>
+                    <p>Cổng thông tin doanh nghiệp, kết nối đối tác, chuyên gia và mở ra cơ hội việc làm IT chất lượng.</p>
+                    <a href="https://www.linkedin.com/company/codingreshapefuture/" target="_blank" class="ecosystem-link">Kết nối <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>
@@ -314,35 +394,208 @@
         </div>
     </section>
 
-    <!-- Services / Channels Section -->
-    <section id="services" class="section bg-darker">
+    <!-- CRF Course Explorer Section -->
+    <section id="courses" class="section bg-darker">
         <div class="container">
             <div class="section-title-wrapper reveal">
-                <h2 class="section-title">Hệ Sinh Thái Hoạt Động</h2>
-                <p class="section-subtitle">Chúng tôi cung cấp các điểm chạm kết nối và hỗ trợ đa chiều thông qua các kênh chính thức của CRF.</p>
+                <span class="badge" style="background: rgba(98, 196, 49, 0.1); color: var(--primary); border: 1px solid rgba(98, 196, 49, 0.2);">CRF EDUCATION</span>
+                <h2 class="section-title">Khóa Học Thực Chiến</h2>
+                <p class="section-subtitle">Chương trình đào tạo ngắn hạn, thực hành hướng dự án (Project-Based) giúp bạn chuẩn bị tốt nhất hành trang sự nghiệp.</p>
                 <div class="accent-line"></div>
             </div>
 
-            <div class="services-grid">
-                <div class="service-card glass-card reveal">
-                    <div class="service-icon-wrapper"><i class="fa-solid fa-graduation-cap"></i></div>
-                    <h3>Coding Education</h3>
-                    <p>Hệ thống khóa học lập trình, workshop và tài liệu được biên soạn kỹ lưỡng cho mọi trình độ.</p>
-                    <a href="https://education.crfnetwork.com/" target="_blank" class="service-link">Học tập ngay <i class="fa-solid fa-arrow-right"></i></a>
+            <!-- Tab Filters -->
+            <div class="course-explorer reveal">
+                <div class="course-tabs">
+                    <button class="course-tab active" data-filter="all">Tất Cả</button>
+                    <button class="course-tab" data-filter="coding">Lập Trình</button>
+                    <button class="course-tab" data-filter="system">Hệ Thống & Cloud</button>
+                    <button class="course-tab" data-filter="network">Mạng & Bảo Mật</button>
                 </div>
 
-                <div class="service-card glass-card reveal">
-                    <div class="service-icon-wrapper"><i class="fa-solid fa-comments"></i></div>
-                    <h3>Cộng Đồng Lập Trình</h3>
-                    <p>Nơi giao lưu, giải đáp thắc mắc và chia sẻ kinh nghiệm dành riêng cho người mới bắt đầu học IT.</p>
-                    <a href="https://www.facebook.com/groups/itforbeginners/" target="_blank" class="service-link">Tham gia nhóm <i class="fa-solid fa-arrow-right"></i></a>
+                <!-- Courses Grid -->
+                <div class="courses-grid">
+                    <!-- CMS -->
+                    <div class="course-card" data-category="coding">
+                        <div class="course-header">
+                            <span class="course-code">CMS</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-laptop-code"></i> Thực hành</span>
+                        </div>
+                        <h3>Web CMS & WordPress</h3>
+                        <p>Lộ trình xây dựng, quản trị và tối ưu website, blog chuyên nghiệp với mã nguồn mở WordPress.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/CMS" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://www.youtube.com/playlist?list=PLRz-2ltlXLUIr1oKxZrPoFzctXAUZOwD_" target="_blank" style="font-size: 0.85rem; color: #ff0000; font-weight: 600; text-decoration: none;"><i class="fa-brands fa-youtube"></i> Video</a>
+                        </div>
+                    </div>
+
+                    <!-- PYT -->
+                    <div class="course-card" data-category="coding">
+                        <div class="course-header">
+                            <span class="course-code">PYT</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-laptop-code"></i> Thực hành</span>
+                        </div>
+                        <h3>Lập Trình Python</h3>
+                        <p>Nền tảng ngôn ngữ Python, ứng dụng tự động hóa tác vụ, scripting và phân tích dữ liệu cơ bản.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/PYT" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Sắp khai giảng</span>
+                        </div>
+                    </div>
+
+                    <!-- CPP -->
+                    <div class="course-card" data-category="coding">
+                        <div class="course-header">
+                            <span class="course-code">CPP</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-brain"></i> Tư duy</span>
+                        </div>
+                        <h3>Ngôn Ngữ C/C++</h3>
+                        <p>Rèn luyện tư duy lập trình cấu trúc, giải thuật, hướng đối tượng (OOP) và tối ưu quản lý bộ nhớ.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/CPP" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Sắp khai giảng</span>
+                        </div>
+                    </div>
+
+                    <!-- GDD -->
+                    <div class="course-card" data-category="coding">
+                        <div class="course-header">
+                            <span class="course-code">GDD</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-gamepad"></i> Game Dev</span>
+                        </div>
+                        <h3>Game Design & Dev</h3>
+                        <p>Tư duy và quy trình thiết kế trò chơi, phát triển dự án game thực tế đa nền tảng.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/GDD" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://www.youtube.com/playlist?list=PLRz-2ltlXLUKYiFcSG1ME0G5-ukGCHtc_" target="_blank" style="font-size: 0.85rem; color: #ff0000; font-weight: 600; text-decoration: none;"><i class="fa-brands fa-youtube"></i> Video</a>
+                        </div>
+                    </div>
+
+                    <!-- LPI -->
+                    <div class="course-card" data-category="system">
+                        <div class="course-header">
+                            <span class="course-code">LPI</span>
+                            <span class="course-type-badge"><i class="fa-brands fa-linux"></i> Linux OS</span>
+                        </div>
+                        <h3>Quản Trị Linux (LPI)</h3>
+                        <p>Quản trị hệ điều hành Linux từ cơ bản đến nâng cao theo khung chương trình chuẩn LPI quốc tế.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/LPI" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://www.youtube.com/playlist?list=PLRz-2ltlXLUIkA8i8TC6pGYzzIWi5b7eP" target="_blank" style="font-size: 0.85rem; color: #ff0000; font-weight: 600; text-decoration: none;"><i class="fa-brands fa-youtube"></i> Video</a>
+                        </div>
+                    </div>
+
+                    <!-- STG -->
+                    <div class="course-card" data-category="system">
+                        <div class="course-header">
+                            <span class="course-code">STG</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-database"></i> Storage</span>
+                        </div>
+                        <h3>Quản Trị Lưu Trữ & SAN</h3>
+                        <p>Thiết lập, tối ưu hạ tầng lưu trữ quy mô doanh nghiệp, công nghệ RAID, SAN, NAS và Backup.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/STG" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Sắp khai giảng</span>
+                        </div>
+                    </div>
+
+                    <!-- K8S -->
+                    <div class="course-card" data-category="system">
+                        <div class="course-header">
+                            <span class="course-code">K8S</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-cloud"></i> DevOps</span>
+                        </div>
+                        <h3>Docker & Kubernetes</h3>
+                        <p>Đóng gói ứng dụng (Containerization) và vận hành hệ thống microservices tự động hóa với K8s.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/K8S" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://www.youtube.com/playlist?list=PLRz-2ltlXLUJTE2tNvIWAzRAG-aqLpzZx" target="_blank" style="font-size: 0.85rem; color: #ff0000; font-weight: 600; text-decoration: none;"><i class="fa-brands fa-youtube"></i> Video</a>
+                        </div>
+                    </div>
+
+                    <!-- MON -->
+                    <div class="course-card" data-category="system">
+                        <div class="course-header">
+                            <span class="course-code">MON</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-heart-pulse"></i> Monitoring</span>
+                        </div>
+                        <h3>Hệ Thống Giám Sát</h3>
+                        <p>Xây dựng hệ thống giám sát toàn diện với Prometheus, Grafana, SigNoz và OpenTelemetry.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/MON" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://devopsedu.vn/xay-dung-he-thong-giam-sat-toan-dien-thuc-te/" target="_blank" style="font-size: 0.85rem; color: var(--primary); font-weight: 600; text-decoration: none;"><i class="fa-solid fa-globe"></i> Blog</a>
+                        </div>
+                    </div>
+
+                    <!-- SEC -->
+                    <div class="course-card" data-category="network">
+                        <div class="course-header">
+                            <span class="course-code">SEC</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-shield-halved"></i> Security</span>
+                        </div>
+                        <h3>An Ninh Mạng & CEH</h3>
+                        <p>Kiến thức an toàn thông tin, thực hành tấn công thử nghiệm và phòng thủ hệ thống thực tế.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/SEC" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://www.youtube.com/playlist?list=PLRz-2ltlXLUIWR3Nmzu5lH-NrAsfScUo0" target="_blank" style="font-size: 0.85rem; color: #ff0000; font-weight: 600; text-decoration: none;"><i class="fa-brands fa-youtube"></i> Video</a>
+                        </div>
+                    </div>
+
+                    <!-- NET -->
+                    <div class="course-card" data-category="network">
+                        <div class="course-header">
+                            <span class="course-code">NET</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-network-wired"></i> Network</span>
+                        </div>
+                        <h3>Quản Trị Mạng (CCNA)</h3>
+                        <p>Thiết lập, cấu hình định tuyến và vận hành mạng máy tính doanh nghiệp thực tế.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/NET" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Sắp khai giảng</span>
+                        </div>
+                    </div>
+
+                    <!-- DBS -->
+                    <div class="course-card" data-category="network">
+                        <div class="course-header">
+                            <span class="course-code">DBS</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-database"></i> Database</span>
+                        </div>
+                        <h3>Hệ Quản Trị CSDL</h3>
+                        <p>Cấu trúc dữ liệu, thiết kế chuẩn hóa quan hệ và truy vấn cơ sở dữ liệu nâng cao.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/DBS" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://www.youtube.com/playlist?list=PLRz-2ltlXLUJwWQW07KiU1UlwTblhzovU" target="_blank" style="font-size: 0.85rem; color: #ff0000; font-weight: 600; text-decoration: none;"><i class="fa-brands fa-youtube"></i> Video</a>
+                        </div>
+                    </div>
+
+                    <!-- CTZ -->
+                    <div class="course-card" data-category="network">
+                        <div class="course-header">
+                            <span class="course-code">CTZ</span>
+                            <span class="course-type-badge"><i class="fa-solid fa-microchip"></i> Hardware</span>
+                        </div>
+                        <h3>Kiến Trúc Máy Tính</h3>
+                        <p>Nền tảng khoa học máy tính, cấu trúc bên trong CPU, bộ nhớ và các lệnh assembly.</p>
+                        <div class="course-footer">
+                            <a href="https://education.crfnetwork.com/CTZ" target="_blank" class="course-action-link">Tài liệu học <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://www.youtube.com/playlist?list=PLRz-2ltlXLULvtN6MQtzk1qrwJUvrxaHn" target="_blank" style="font-size: 0.85rem; color: #ff0000; font-weight: 600; text-decoration: none;"><i class="fa-brands fa-youtube"></i> Video</a>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="service-card glass-card reveal">
-                    <div class="service-icon-wrapper"><i class="fa-solid fa-circle-nodes"></i></div>
-                    <h3>Giải Pháp Công Nghệ</h3>
-                    <p>Tư vấn, xây dựng và chuyển giao giải pháp phần mềm, chuyển đổi số tối ưu cho đối tác và doanh nghiệp.</p>
-                    <a href="https://www.facebook.com/codingreshapefuture/" target="_blank" class="service-link">Kết nối hợp tác <i class="fa-solid fa-arrow-right"></i></a>
+                <!-- Credentials / Verification Card -->
+                <div class="verification-highlight-card glass-card reveal" style="margin-top: 3rem; padding: 2.5rem; border-radius: 18px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 300px;">
+                        <span class="badge" style="background: rgba(127, 29, 219, 0.1); color: #c084fc; border: 1px solid rgba(127, 29, 219, 0.2); margin-bottom: 1rem; display: inline-block;">VERIFY CREDENTIALS</span>
+                        <h3 style="font-size: 1.6rem; margin-bottom: 0.75rem; font-weight: 700; color: var(--text-primary);">Xác Thực Chứng Chỉ Học Viên</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.5; margin-bottom: 0;">
+                            Học viên hoàn thành khóa học thực chiến của CRF được cấp chứng chỉ số định danh độc bản. Nhà tuyển dụng và đối tác có thể dễ dàng xác thực năng lực trực tuyến qua cổng dữ liệu chính thức.
+                        </p>
+                    </div>
+                    <a href="https://verify.crfnetwork.com/" target="_blank" class="btn btn-primary" style="padding: 1rem 2rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;">
+                        Xác Thực Ngay <i class="fa-solid fa-shield-check"></i>
+                    </a>
                 </div>
             </div>
         </div>
@@ -448,7 +701,7 @@
                         </div>
                         <div class="form-group">
                             <label for="email" class="form-label">Địa chỉ Email</label>
-                            <input type="email" id="email" required class="form-input" placeholder="email@viethan.com">
+                            <input type="email" id="email" required class="form-input" placeholder="your-email@example.com">
                         </div>
                         <div class="form-group">
                             <label for="field" class="form-label">Lĩnh vực chuyên môn</label>
@@ -470,9 +723,12 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <div class="footer-logo-text">CRF<span>.</span></div>
-                    <p style="margin-bottom: 1.5rem;">Coding Reshape Future Co. LTD</p>
-                    <p>Bệ phóng vững chắc nâng tầm thương hiệu cá nhân của các lập trình viên tài năng thông qua sức mạnh truyền thông cộng hưởng.</p>
+                    <div class="footer-logo-text" style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+                        <img src="./icon.png" alt="CRF Logo" style="height: 30px; width: auto;">
+                        <span class="text-gradient" style="font-weight: 800; font-size: 1.4rem; letter-spacing: 0.5px;">CRF NETWORK</span>
+                    </div>
+                    <p style="margin-bottom: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">Coding Reshape Future Co. LTD</p>
+                    <p style="font-size: 0.88rem; line-height: 1.6;">Bệ phóng vững chắc nâng tầm thương hiệu cá nhân của các lập trình viên tài năng thông qua sức mạnh truyền thông cộng hưởng.</p>
                 </div>
                 
                 <div class="footer-col">
@@ -480,9 +736,11 @@
                     <ul class="footer-links">
                         <li><a href="#home">Trang Chủ</a></li>
                         <li><a href="#about">Giới Thiệu</a></li>
+                        <li><a href="#ecosystem">Hệ Sinh Thái</a></li>
                         <li><a href="#manifesto">Lời Ngỏ</a></li>
-                        <li><a href="#comparison">Giải Pháp</a></li>
+                        <li><a href="#courses">Khóa Học</a></li>
                         <li><a href="#team">Mảnh Ghép</a></li>
+                        <li><a href="#contact">Đồng Hành</a></li>
                     </ul>
                 </div>
 
@@ -492,7 +750,7 @@
                         <li><a href="https://blog.crfnetwork.com/" target="_blank">Technical Blog</a></li>
                         <li><a href="https://education.crfnetwork.com/" target="_blank">E-Learning Platform</a></li>
                         <li><a href="https://github.com/codingreshapefuture/" target="_blank">GitHub</a></li>
-                        <li><a href="https://blog.crfnetwork.com/privacy-policy/" target="_blank">Chính Sách Bảo Mật</a></li>
+                        <li><a href="https://verify.crfnetwork.com/" target="_blank">Xác Thực Chứng Chỉ</a></li>
                     </ul>
                 </div>
 
@@ -513,7 +771,7 @@
             <div class="footer-bottom">
                 <p>&copy; 2026 CRF - Coding Reshape Future Co. LTD. All rights reserved.</p>
                 <div style="display: flex; gap: 1.5rem;">
-                    <a href="https://www.crfnetwork.com/" target="_blank" style="color: var(--text-muted);">crfnetwork.com</a>
+                    <a href="https://www.crfnetwork.com/" target="_blank" style="color: var(--text-muted); text-decoration: none;">crfnetwork.com</a>
                 </div>
             </div>
         </div>
