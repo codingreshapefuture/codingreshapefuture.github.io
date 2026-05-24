@@ -1,447 +1,464 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CRF - Coding Reshape Future Co. LTD</title>
+    <title>CRF - Coding Reshape Future | Hệ Sinh Thái Cộng Hưởng Công Nghệ</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Coding Reshape Future (CRF) - Bệ phóng vững chắc cho các chuyên gia và lập trình viên IT. Xây dựng thương hiệu cá nhân thông qua sức mạnh truyền thông cộng hưởng.">
+    <meta name="keywords" content="CRF, Coding Reshape Future, CNTT, IT, Lập trình, Cộng đồng IT, MCN, Truyền thông cộng hưởng">
     <link rel="icon" href="./icon.png" type="image/png" />
     <meta name="google-adsense-account" content="ca-pub-2759895185543227">
-    <link href="https://fonts.googleapis.com/css?family=Reem+Kufi|Roboto:300" rel="stylesheet">
-    <link href="https://use.fontawesome.com/releases/v6.0.0/css/all.css" rel="stylesheet">
+
+    <!-- CSS styles & Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
-
-        body {
-            font-family: 'Poppins', sans-serif;
-            scroll-behavior: smooth;
-        }
-
-        .hero-gradient {
-            background: linear-gradient(135deg, #0f2027, #204320, #34642c);
-        }
-
-        .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        .social-icon {
-            transition: all 0.3s ease;
-        }
-
-        .social-icon:hover {
-            transform: scale(1.2);
-        }
-
-        .animate-float {
-            animation: float 6s ease-in-out infinite;
-        }
-
-        @keyframes float {
-            0% {
-                transform: translateY(0px);
-            }
-
-            50% {
-                transform: translateY(-20px);
-            }
-
-            100% {
-                transform: translateY(0px);
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="./style.css">
 </head>
 
-<body class="bg-gray-50">
-    <!-- Navigation -->
-    <nav class="bg-white shadow-md fixed w-full z-10">
-        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
-            <div class="flex items-center space-x-2">
-                <div class="text-green-600 text-3xl font-bold">CRF</div>
-                <div class="hidden md:block text-gray-600 text-sm">Coding Reshape Future</div>
+<body>
+    <!-- Floating Glass Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo-group">
+                <a href="#home" class="logo-text">CRF<span>.</span></a>
+                <span class="logo-sub">Coding Reshape Future</span>
             </div>
 
-            <div class="hidden md:flex space-x-8">
-                <a href="#home" class="text-gray-700 hover:text-green-600 font-medium">Home</a>
-                <a href="#about" class="text-gray-700 hover:text-green-600 font-medium">About</a>
-                <a href="#services" class="text-gray-700 hover:text-green-600 font-medium">Services</a>
-                <a href="#community" class="text-gray-700 hover:text-green-600 font-medium">Community</a>
-                <a href="#contact" class="text-gray-700 hover:text-green-600 font-medium">Contact</a>
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active">Trang Chủ</a>
+                <a href="#about" class="nav-link">Giới Thiệu</a>
+                <a href="#manifesto" class="nav-link">Lời Ngỏ</a>
+                <a href="#comparison" class="nav-link">Giải Pháp</a>
+                <a href="#team" class="nav-link">Mảnh Ghép</a>
+                <a href="#contact" class="nav-link">Đồng Hành</a>
             </div>
 
-            <div class="md:hidden">
-                <button id="menu-toggle" class="text-gray-700 focus:outline-none">
-                    <i class="fa-solid fa-bars text-xl"></i>
-                </button>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
-            <div class="container mx-auto px-4 py-2 flex flex-col space-y-3">
-                <a href="#home" class="text-gray-700 hover:text-green-600 font-medium py-2">Home</a>
-                <a href="#about" class="text-gray-700 hover:text-green-600 font-medium py-2">About</a>
-                <a href="#services" class="text-gray-700 hover:text-green-600 font-medium py-2">Services</a>
-                <a href="#community" class="text-gray-700 hover:text-green-600 font-medium py-2">Community</a>
-                <a href="#contact" class="text-gray-700 hover:text-green-600 font-medium py-2">Contact</a>
-            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="hero-gradient min-h-screen flex items-center pt-16">
-        <div class="container mx-auto px-4 py-16">
-            <div class="flex flex-col md:flex-row items-center">
-                <div class="md:w-1/2 text-center md:text-left text-white">
-                    <h1 class="text-4xl md:text-6xl font-bold mb-4">Hello, we are CRF</h1>
-                    <h2 class="text-xl md:text-3xl font-light mb-8">- Coding Reshape Future -</h2>
-                    <p class="text-lg md:text-xl mb-8 opacity-90">We provide free technology, education and support
-                        solutions for those who are just starting out, out of the industry or struggling in the IT
-                        industry.</p>
-                    <div class="flex flex-wrap justify-center md:justify-start gap-4">
-                        <a href="#contact"
-                            class="bg-green-600 hover:bg-green-700 text-white font-medium py-3 px-6 rounded-lg transition duration-300">Get
-                            Started</a>
-                        <a href="#about"
-                            class="bg-transparent border-2 border-white text-white font-medium py-3 px-6 rounded-lg hover:bg-white hover:text-green-600 transition duration-300">Learn
-                            More</a>
+    <header id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content reveal">
+                    <span class="badge">Ecosystem & Community Brand</span>
+                    <h1 class="hero-title">Kiến Tạo Tương Lai <span>Công Nghệ</span> Cộng Hưởng</h1>
+                    <p class="hero-description">Chúng tôi cung cấp hệ sinh thái, bệ phóng thương hiệu cộng đồng và giải pháp hỗ trợ toàn diện giúp lập trình viên và chuyên gia IT khẳng định vị thế độc bản.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Tham Gia Ngay <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#manifesto" class="btn btn-secondary">Đọc Lời Ngỏ</a>
                     </div>
                 </div>
-                <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
-                    <div class="animate-float">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="350" height="350" viewBox="0 0 200 200"
-                            class="text-white">
-                            <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="2">
-                            </circle>
-                            <g fill="none" stroke="currentColor">
-                                <path d="M40,70 Q100,20 160,70" stroke-width="2"></path>
-                                <path d="M40,130 Q100,180 160,130" stroke-width="2"></path>
-                                <path d="M70,40 Q20,100 70,160" stroke-width="2"></path>
-                                <path d="M130,40 Q180,100 130,160" stroke-width="2"></path>
+                
+                <div class="hero-visual reveal">
+                    <div class="hero-svg-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="floating-icon">
+                            <defs>
+                                <linearGradient id="glow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#10b981" stop-opacity="0.8" />
+                                    <stop offset="100%" stop-color="#059669" stop-opacity="0.2" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="100" cy="100" r="80" fill="none" stroke="url(#glow-grad)" stroke-width="1.5" stroke-dasharray="4,4"></circle>
+                            <circle cx="100" cy="100" r="60" fill="none" stroke="#10b981" stroke-opacity="0.2" stroke-width="1"></circle>
+                            <g fill="none" stroke="#10b981" stroke-opacity="0.6" stroke-width="1">
+                                <path d="M40,70 Q100,20 160,70"></path>
+                                <path d="M40,130 Q100,180 160,130"></path>
+                                <path d="M70,40 Q20,100 70,160"></path>
+                                <path d="M130,40 Q180,100 130,160"></path>
                             </g>
-                            <image href="./icon.png" x="60" y="60"
-                                width="80" height="80"></image>
-
-                            <circle cx="100" cy="100" r="40" fill="rgba(255,255,255,0.1)"></circle>
-                            <text x="50%" y="190px" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
-                                font-size="10">CODING RESHAPE FUTURE</text>
+                            <image href="./icon.png" x="65" y="65" width="70" height="70"></image>
+                            <circle cx="100" cy="100" r="35" fill="rgba(16, 185, 129, 0.05)" stroke="#10b981" stroke-width="0.5"></circle>
                         </svg>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </header>
 
     <!-- About Section -->
-    <section id="about" class="py-20 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">About CRF</h2>
-                <div class="w-24 h-1 bg-green-600 mx-auto"></div>
+    <section id="about" class="section bg-darker">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <h2 class="section-title">Về Chúng Tôi</h2>
+                <p class="section-subtitle">Coding Reshape Future (CRF) nỗ lực tạo dựng một môi trường phát triển toàn diện, chia sẻ tri thức công nghệ vững vàng.</p>
+                <div class="accent-line"></div>
             </div>
 
-            <div class="flex flex-col md:flex-row items-center gap-12">
-                <div class="md:w-1/2">
-                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Our Mission</h3>
-                    <p class="text-gray-600 mb-6">We put a lot of effort into how young people can have the best
-                        programming background. We also create a blended learning environment where young people can
-                        learn and share knowledge with each other. At the same time, we also build an accurate and
-                        efficient knowledge system.</p>
+            <div class="about-grid">
+                <div class="reveal">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 1.5rem; color: var(--text-primary);">Sứ Mệnh & Tầm Nhìn</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                        Chúng tôi cống hiến để mang lại nền tảng lập trình vững chắc nhất cho thế hệ trẻ. Thông qua môi trường học tập tích hợp, các lập trình viên có thể vừa trau dồi tri thức vừa hỗ trợ phát triển lẫn nhau.
+                    </p>
+                    <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.05rem;">
+                        Đến năm 2026, hành trình bền bỉ vì cộng đồng CNTT đã giúp CRF tích lũy nguồn tri thức sâu sắc và mạng lưới đối tác rộng lớn, biến đây thành bệ đỡ vững chắc cho các cá nhân tỏa sáng.
+                    </p>
+                    <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+                        <a href="https://education.crfnetwork.com/" target="_blank" class="service-link"><i class="fa-solid fa-graduation-cap"></i> Nền Tảng Học Tập</a>
+                        <a href="https://blog.crfnetwork.com/" target="_blank" class="service-link"><i class="fa-solid fa-book-open"></i> Trang Kỹ Thuật</a>
+                    </div>
+                </div>
 
-                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Our Vision</h3>
-                    <p class="text-gray-600 mb-6">We are always eager to synthesize and share all of our knowledge about
-                        technology, programming, security, and a lot of useful knowledge about pre-IT for everyone to
-                        help young people can follow their passion and the path they have chosen.</p>
+                <div class="about-features reveal">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fa-solid fa-code"></i></div>
+                        <h4>Chuyên Môn IT</h4>
+                        <p>Đào tạo, định hướng chuyên sâu về lập trình và giải pháp công nghệ.</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                        <h4>Kết Nối Cộng Đồng</h4>
+                        <p>Mạng lưới kết nối hỗ trợ học viên từ xuất phát điểm đến doanh nghiệp.</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
+                        <h4>Hợp Tác Chiến Lược</h4>
+                        <p>Đồng hành cùng các đối tác lớn thúc đẩy truyền thông thương hiệu.</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <h4>Bệ Phóng Sự Nghiệp</h4>
+                        <p>Nâng bước tài năng công nghệ từ im lặng bước ra sân khấu lớn.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                    <div class="flex flex-wrap gap-4 mt-8">
-                        <div class="flex items-center">
-                            <div class="bg-green-100 p-3 rounded-full mr-3">
-                                <i class="fa-solid fa-graduation-cap text-green-600 text-xl"></i>
-                            </div>
-                            <span class="text-gray-700 font-medium">Quality Education</span>
+    <!-- Manifesto / Lời Ngỏ Section -->
+    <section id="manifesto" class="section">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <span class="badge">Founder's Message</span>
+                <h2 class="section-title">Tại Sao Người Giỏi Vẫn Cần Một "Mái Nhà"?</h2>
+                <p class="section-subtitle">Góc nhìn chiến lược về tầm nhìn dài hạn và sức mạnh của Truyền Thông Cộng Hưởng (Synergistic Branding).</p>
+                <div class="accent-line"></div>
+            </div>
+
+            <div class="manifesto-layout">
+                <div class="manifesto-editor glass-card reveal">
+                    <div class="manifesto-header-block">
+                        <h3 class="manifesto-title">BÀI TOÁN TẦM NHÌN VÀ SỨC MẠNH CỦA TRUYỀN THÔNG CỘNG HƯỞNG</h3>
+                        <div class="manifesto-meta">
+                            <span><i class="fa-solid fa-user"></i> Thiên Phong</span>
+                            <span><i class="fa-solid fa-calendar"></i> Năm 2026</span>
+                            <span><i class="fa-solid fa-bookmark"></i> Tâm thư sáng lập</span>
                         </div>
-                        <div class="flex items-center">
-                            <div class="bg-green-100 p-3 rounded-full mr-3">
-                                <i class="fa-solid fa-users text-green-600 text-xl"></i>
-                            </div>
-                            <span class="text-gray-700 font-medium">Community Support</span>
+                    </div>
+
+                    <div class="manifesto-body">
+                        <p>Có một câu hỏi mà tôi thấy rất nhiều người thắc mắc: <strong>Tại sao nhiều KOL, KOC nổi tiếng, sở hữu mức thu nhập khủng, sức ảnh hưởng đôi khi lấn át cả công ty mẹ, nhưng họ vẫn chấp nhận đi làm và gắn bó với một tổ chức truyền thông (như Schannel chẳng hạn) thay vì tự lập đế chế riêng?</strong></p>
+                        
+                        <p>Với những người đi đường dài, câu trả lời nằm ở hai chữ: <strong>Tầm nhìn</strong>.</p>
+                        
+                        <p>Khi bạn có một tầm nhìn đủ rộng, bạn sẽ hiểu được sức mạnh khổng lồ của <strong>Truyền thông cộng hưởng (Synergistic Branding)</strong>.</p>
+
+                        <div class="manifesto-highlight-quote">
+                            "Đi một mình có thể nhanh, nhưng để tạo ra tiếng vang sâu rộng và bền vững, bạn cần cộng hưởng xã hội."
                         </div>
-                        <div class="flex items-center">
-                            <div class="bg-green-100 p-3 rounded-full mr-3">
-                                <i class="fa-solid fa-lightbulb text-green-600 text-xl"></i>
-                            </div>
-                            <span class="text-gray-700 font-medium">Innovation</span>
+
+                        <p>Gần một thập kỷ quan sát, cọ xát với ngành truyền thông và làm việc cùng nhiều chuyên gia đầu ngành, tôi nhận ra một sự thật phũ phàng: Việc tự xây dựng Thương hiệu cá nhân (Personal Brand) từ con số 0 là một con đường cực kỳ dốc. Ngay cả khi bạn may mắn có một nội dung "viral", nếu thiếu đi một bệ phóng cộng đồng vững chắc (Community Brand), sự nổi tiếng đó rất dễ bay hơi và hiếm khi tạo ra sức nặng chuyển đổi thực sự.</p>
+                        
+                        <p>Đứng trong một hệ sinh thái (Media Partner/MCN) giúp bạn có người "đỡ đần" cơ sở hạ tầng, từ ý tưởng, sản xuất, tối ưu hóa đa nền tảng đến đàm phán thương mại và quản trị rủi ro.</p>
+                        
+                        <p>Đó cũng chính là triết lý cốt lõi mà tôi và những người cộng sự đang theo đuổi tại <strong>Coding Reshape Future (CRF)</strong>. Chúng tôi không đúc mọi người vào chung một khuôn. Thay vào đó, các bạn được trao quyền làm chủ và hoàn toàn chủ động định hướng sự phát triển dựa trên chính điểm mạnh độc bản của mình.</p>
+                        
+                        <p>Chính cái "title" là nhân sự CRF, cộng hưởng cùng danh tiếng của tổ chức, là một chứng chỉ bảo chứng năng lực, giúp từng thành viên tự tin khẳng định vị thế, mở rộng tệp khán giả và xây dựng Personal Brand sắc bén. <strong>Bạn dùng uy tín tổ chức bẩy bản thân lên, và ngược lại, thành tựu của bạn tiếp tục làm giàu thêm cho danh tiếng chung. Đó là vòng lặp cùng thắng.</strong></p>
+
+                        <div class="manifesto-signature">
+                            <span class="signature-name">Thiên Phong</span>
+                            <span class="signature-title">CEO & Founder, Coding Reshape Future</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="md:w-1/2 grid grid-cols-2 gap-6">
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md card-hover transition-all duration-300">
-                        <div class="text-green-600 text-3xl mb-4">
-                            <i class="fa-solid fa-code"></i>
-                        </div>
-                        <h4 class="text-xl font-semibold text-gray-800 mb-2">Coding Expertise</h4>
-                        <p class="text-gray-600">Expert-led training in modern programming languages and frameworks.</p>
-                    </div>
-
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md card-hover transition-all duration-300">
-                        <div class="text-green-600 text-3xl mb-4">
-                            <i class="fa-solid fa-chalkboard-teacher"></i>
-                        </div>
-                        <h4 class="text-xl font-semibold text-gray-800 mb-2">Education Platform</h4>
-                        <p class="text-gray-600">Comprehensive learning resources for beginners to advanced developers.
+                <div class="manifesto-side">
+                    <div class="info-card glass-card reveal">
+                        <h4 class="info-card-title"><i class="fa-solid fa-lightbulb"></i> Bài học đi đường dài</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                            Sáng tạo nội dung hoặc viết mã chỉ là một phần rất nhỏ của hành trình. Cơ sở hạ tầng và bệ đỡ cộng đồng mới là điều giữ bạn phát triển vững bền.
+                        </p>
+                        <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                            Sự cộng hưởng giữa cá nhân và tổ chức tạo ra đòn bẩy uy tín kép.
                         </p>
                     </div>
 
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md card-hover transition-all duration-300">
-                        <div class="text-green-600 text-3xl mb-4">
-                            <i class="fa-solid fa-handshake"></i>
-                        </div>
-                        <h4 class="text-xl font-semibold text-gray-800 mb-2">Industry Partnerships</h4>
-                        <p class="text-gray-600">Collaborations with leading tech companies and organizations.</p>
-                    </div>
-
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md card-hover transition-all duration-300">
-                        <div class="text-green-600 text-3xl mb-4">
-                            <i class="fa-solid fa-rocket"></i>
-                        </div>
-                        <h4 class="text-xl font-semibold text-gray-800 mb-2">Career Growth</h4>
-                        <p class="text-gray-600">Supporting your journey from learning to professional success.</p>
+                    <div class="info-card glass-card reveal">
+                        <h4 class="info-card-title"><i class="fa-solid fa-chart-line"></i> Sức mạnh cộng hưởng</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                            Ví dụ điển hình từ Schannel hợp tác cùng Cục Thông tin đối ngoại quảng bá Bảo tàng Lịch sử Quân sự Việt Nam đạt <strong>hơn 10 triệu lượt xem</strong> chỉ với 15 nội dung.
+                        </p>
+                        <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                            Đây là ngưỡng lan tỏa mà một cá nhân đơn độc cực kỳ khó chạm tới nếu không đứng trong một hệ sinh thái.
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="py-20 bg-gray-50">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Services</h2>
-                <div class="w-24 h-1 bg-green-600 mx-auto mb-6"></div>
-                <p class="text-gray-600 max-w-2xl mx-auto">We offer a comprehensive range of services designed to help
-                    individuals and organizations harness the power of technology.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover transition-all duration-300">
-                    <div class="bg-green-600 text-white p-4 text-center">
-                        <i class="fa-solid fa-laptop-code text-4xl"></i>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Coding Education</h3>
-                        <p class="text-gray-600 mb-4">Structured courses, workshops, and tutorials for all skill levels.
-                            Learn programming languages, frameworks, and development methodologies.</p>
-                        <a href="https://education.crfnetwork.com/" class="text-green-600 font-medium hover:underline flex items-center">
-                            Learn more <i class="fa-solid fa-arrow-right ml-2"></i>
-                        </a>
-                    </div>
+    <!-- Statistics Section -->
+    <section id="stats" class="section bg-darker">
+        <div class="container">
+            <div class="stats-dashboard">
+                <div class="reveal">
+                    <span class="badge">Data & Reports</span>
+                    <h2 style="font-size: 2.2rem; margin-bottom: 1.5rem; line-height: 1.2;">Những Con Số Bảo Chứng Sức Mạnh Tổ Chức</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        Các số liệu nghiên cứu toàn cầu đã chứng minh sức mạnh của mô hình cộng hưởng giữa Thương hiệu cá nhân và Bệ phóng tổ chức.
+                    </p>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; border-left: 2px solid var(--primary); padding-left: 1rem; margin-bottom: 2rem;">
+                        Nguồn tham khảo: Hinge Marketing "Visible Expertise Report", DSMN8/Forbes Report về mức độ ảnh hưởng của nhân sự, và Báo cáo mô hình MCN từ Ping Network.
+                    </p>
                 </div>
 
-                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover transition-all duration-300">
-                    <div class="bg-green-600 text-white p-4 text-center">
-                        <i class="fa-solid fa-users-gear text-4xl"></i>
+                <div class="stats-grid">
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-number" data-target="84">84%</div>
+                        <div class="stat-label">Củng Cố Danh Tiếng</div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">Người tiêu dùng tin rằng danh tiếng tổ chức được định hình nhờ thương hiệu cá nhân của đội ngũ nhân sự.</p>
+                        <div class="stat-source">Forbes / DSMN8</div>
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Community Building</h3>
-                        <p class="text-gray-600 mb-4">Join our thriving community of developers, mentors, and tech
-                            enthusiasts. Networking events, forums, and collaborative projects.</p>
-                        <a href="https://www.facebook.com/groups/itforbeginners/" class="text-green-600 font-medium hover:underline flex items-center">
-                            Learn more <i class="fa-solid fa-arrow-right ml-2"></i>
-                        </a>
-                    </div>
-                </div>
 
-                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover transition-all duration-300">
-                    <div class="bg-green-600 text-white p-4 text-center">
-                        <i class="fa-solid fa-gears text-4xl"></i>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Tech Solutions</h3>
-                        <p class="text-gray-600 mb-4">Custom software development, consulting services, and technical
-                            support for businesses and organizations of all sizes.</p>
-                        <a href="https://www.facebook.com/codingreshapefuture/" class="text-green-600 font-medium hover:underline flex items-center">
-                            Learn more <i class="fa-solid fa-arrow-right ml-2"></i>
-                        </a>
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-number" data-target="13">13x</div>
+                        <div class="stat-label">Thu Nhập & Chuyển Đổi</div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">Chuyên gia "Global Superstar" có bệ phóng tổ chức sở hữu mức thù lao cao gấp 13 lần người đi một mình.</p>
+                        <div class="stat-source">Hinge Marketing</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Community Section -->
-    <section id="community" class="py-20 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Join Our Community</h2>
-                <div class="w-24 h-1 bg-green-600 mx-auto mb-6"></div>
-                <p class="text-gray-600 max-w-2xl mx-auto">Connect with like-minded individuals, share knowledge, and
-                    grow together in our vibrant tech community.</p>
+    <!-- Solo vs Ecosystem Comparison Section -->
+    <section id="comparison" class="section">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <span class="badge">Strategic Comparison</span>
+                <h2 class="section-title">Hai Con Đường Phát Triển</h2>
+                <p class="section-subtitle">So sánh khách quan giữa việc tự xây dựng thương hiệu đơn độc và phát triển cùng hệ sinh thái CRF.</p>
+                <div class="accent-line"></div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-gray-50 p-6 rounded-lg shadow-sm text-center card-hover transition-all duration-300">
-                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="fa-brands fa-facebook text-green-600 text-2xl"></i>
+            <div class="comparison-grid">
+                <!-- Solo Card -->
+                <div class="comparison-card solo glass-card reveal">
+                    <div class="comparison-card-header">
+                        <i class="fa-solid fa-user-slash"></i>
+                        <h3 class="comparison-card-title">Tự Đi Một Mình</h3>
                     </div>
-                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Fanpage Facebook</h3>
-                    <p class="text-gray-600 mb-4">Follow our page for updates, events, and tech insights.</p>
-                    <a href="https://www.facebook.com/codingreshapefuture/" target="_blank"
-                        class="inline-block bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300">Follow
-                        Us</a>
+                    <ul class="comparison-list">
+                        <li class="comparison-item">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div class="comparison-item-text">
+                                <h5>Độ Dốc Cực Kỳ Lớn</h5>
+                                <p>Xây dựng thương hiệu cá nhân từ số 0 đòi hỏi lượng tài nguyên khổng lồ và thời gian kéo dài.</p>
+                            </div>
+                        </li>
+                        <li class="comparison-item">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div class="comparison-item-text">
+                                <h5>Quá Tải Vận Hành</h5>
+                                <p>Phải gồng gánh tất cả: từ lên ý tưởng, sản xuất, tối ưu đa nền tảng, đàm phán hợp đồng thương mại đến quản trị rủi ro.</p>
+                            </div>
+                        </li>
+                        <li class="comparison-item">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div class="comparison-item-text">
+                                <h5>Nổi Tiếng Dễ Bay Hơi</h5>
+                                <p>Nội dung viral nhất thời thiếu đi bệ đỡ cộng đồng bền vững sẽ nhanh chóng giảm tương tác và khó tạo chuyển đổi thực tế.</p>
+                            </div>
+                        </li>
+                    </ul>
                 </div>
 
-                <div class="bg-gray-50 p-6 rounded-lg shadow-sm text-center card-hover transition-all duration-300">
-                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="fa-solid fa-user-group text-green-600 text-2xl"></i>
+                <!-- Ecosystem Card -->
+                <div class="comparison-card ecosystem glass-card reveal">
+                    <div class="comparison-card-header">
+                        <i class="fa-solid fa-users-viewfinder"></i>
+                        <h3 class="comparison-card-title">Hệ Sinh Thái CRF</h3>
                     </div>
-                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Facebook Group</h3>
-                    <p class="text-gray-600 mb-4">Join our community group for beginners in IT and coding.</p>
-                    <a href="https://www.facebook.com/groups/itforbeginners/" target="_blank"
-                        class="inline-block bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300">Join
-                        Now</a>
-                </div>
-
-                <div class="bg-gray-50 p-6 rounded-lg shadow-sm text-center card-hover transition-all duration-300">
-                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="fa-brands fa-youtube text-green-600 text-2xl"></i>
-                    </div>
-                    <h3 class="text-lg font-semibold text-gray-800 mb-2">YouTube Channels</h3>
-                    <p class="text-gray-600 mb-4">Educational videos, tutorials, and tech discussions.</p>
-                    <a href="https://www.youtube.com/@CodingReshapeFuture/" target="_blank"
-                        class="inline-block bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300">Official
-                        Channel</a>
-                </div>
-
-                <div class="bg-gray-50 p-6 rounded-lg shadow-sm text-center card-hover transition-all duration-300">
-                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="fa-solid fa-school text-green-600 text-2xl"></i>
-                    </div>
-                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Education Platform</h3>
-                    <p class="text-gray-600 mb-4">Access our comprehensive learning resources and courses.</p>
-                    <div class="flex flex-col space-y-2">
-                        <a href="https://blog.crfnetwork.com/" target="_blank"
-                            class="inline-block bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300">Technical
-                            Blogs</a>
-                        <a href="https://education.crfnetwork.com/" target="_blank"
-                            class="inline-block bg-gray-200 text-gray-700 py-2 px-4 rounded-lg hover:bg-gray-300 transition duration-300">Start
-                            Learning</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="mt-16 text-center">
-                <h3 class="text-2xl font-semibold text-gray-800 mb-6">Follow Us On Social Media</h3>
-                <div class="flex flex-wrap justify-center gap-6">
-                    <a href="https://www.facebook.com/codingreshapefuture/" target="_blank"
-                        class="social-icon text-blue-600 hover:text-green-800 text-3xl">
-                        <i class="fa-brands fa-facebook"></i>
-                    </a>
-                    <a href="https://www.youtube.com/@CodingReshapeFuture/" target="_blank"
-                        class="social-icon text-red-600 hover:text-red-800 text-3xl">
-                        <i class="fa-brands fa-youtube"></i>
-                    </a>
-                    <a href="https://www.tiktok.com/@codingreshapefuture/" target="_blank"
-                        class="social-icon text-gray-800 hover:text-black text-3xl">
-                        <i class="fa-brands fa-tiktok"></i>
-                    </a>
-                    <a href="https://blog.crfnetwork.com/" target="_blank"
-                        class="social-icon text-orange-600 hover:text-orange-800 text-3xl">
-                        <i class="fa-solid fa-pen-to-square"></i>
-                    </a>
-                    <a href="https://github.com/codingreshapefuture/" target="_blank"
-                        class="social-icon text-gray-800 hover:text-black text-3xl">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/company/codingreshapefuture/" target="_blank"
-                        class="social-icon text-blue-700 hover:text-green-900 text-3xl">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
+                    <ul class="comparison-list">
+                        <li class="comparison-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div class="comparison-item-text">
+                                <h5>Đỡ Đần Cơ Sở Hạ Tầng</h5>
+                                <p>CRF lo liệu và hỗ trợ nền tảng vận hành giúp bạn tập trung hoàn toàn vào chuyên môn sáng tạo và phát triển giá trị cốt lõi.</p>
+                            </div>
+                        </li>
+                        <li class="comparison-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div class="comparison-item-text">
+                                <h5>Bảo Chứng Năng Lực</h5>
+                                <p>Danh tiếng của tổ chức là chứng chỉ gián tiếp khẳng định vị thế, mở rộng tệp khán giả nhanh gấp nhiều lần.</p>
+                            </div>
+                        </li>
+                        <li class="comparison-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div class="comparison-item-text">
+                                <h5>Được Trao Quyền Tuyệt Đối</h5>
+                                <p>Chúng tôi không đúc bạn vào chung một khuôn. Bạn hoàn toàn chủ động định hình hướng đi dựa trên thế mạnh cá nhân.</p>
+                            </div>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-gray-50">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Get In Touch</h2>
-                <div class="w-24 h-1 bg-green-600 mx-auto mb-6"></div>
-                <p class="text-gray-600 max-w-2xl mx-auto">Have questions or want to learn more about our services?
-                    Reach out to us today.</p>
+    <!-- Services / Channels Section -->
+    <section id="services" class="section bg-darker">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <h2 class="section-title">Hệ Sinh Thái Hoạt Động</h2>
+                <p class="section-subtitle">Chúng tôi cung cấp các điểm chạm kết nối và hỗ trợ đa chiều thông qua các kênh chính thức của CRF.</p>
+                <div class="accent-line"></div>
             </div>
 
-            <div class="flex flex-col md:flex-row gap-12">
-                <div class="md:w-1/2 bg-white p-8 rounded-lg shadow-md">
-                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Contact Information</h3>
+            <div class="services-grid">
+                <div class="service-card glass-card reveal">
+                    <div class="service-icon-wrapper"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Coding Education</h3>
+                    <p>Hệ thống khóa học lập trình, workshop và tài liệu được biên soạn kỹ lưỡng cho mọi trình độ.</p>
+                    <a href="https://education.crfnetwork.com/" target="_blank" class="service-link">Học tập ngay <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
 
-                    <div class="space-y-6">
-                        <div class="flex items-start">
-                            <div class="bg-green-100 p-3 rounded-full mr-4">
-                                <i class="fa-solid fa-envelope text-green-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-lg font-medium text-gray-800">Email</h4>
-                                <p class="text-gray-600">admin@crfnetwork.com</p>
-                            </div>
-                        </div>
+                <div class="service-card glass-card reveal">
+                    <div class="service-icon-wrapper"><i class="fa-solid fa-comments"></i></div>
+                    <h3>Cộng Đồng Lập Trình</h3>
+                    <p>Nơi giao lưu, giải đáp thắc mắc và chia sẻ kinh nghiệm dành riêng cho người mới bắt đầu học IT.</p>
+                    <a href="https://www.facebook.com/groups/itforbeginners/" target="_blank" class="service-link">Tham gia nhóm <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
 
-                        <div class="flex items-start">
-                            <div class="bg-green-100 p-3 rounded-full mr-4">
-                                <i class="fa-solid fa-location-dot text-green-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-lg font-medium text-gray-800">Location</h4>
-                                <p class="text-gray-600">52 P. Hai Bà Trưng, Trần Hưng Đạo, Hoàn Kiếm, Hà Nội</p>
-                            </div>
-                        </div>
+                <div class="service-card glass-card reveal">
+                    <div class="service-icon-wrapper"><i class="fa-solid fa-circle-nodes"></i></div>
+                    <h3>Giải Pháp Công Nghệ</h3>
+                    <p>Tư vấn, xây dựng và chuyển giao giải pháp phần mềm, chuyển đổi số tối ưu cho đối tác và doanh nghiệp.</p>
+                    <a href="https://www.facebook.com/codingreshapefuture/" target="_blank" class="service-link">Kết nối hợp tác <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                        <div class="flex items-start">
-                            <div class="bg-green-100 p-3 rounded-full mr-4">
-                                <i class="fa-solid fa-phone text-green-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-lg font-medium text-gray-800">Phone</h4>
-                                <p class="text-gray-600">(+84) 967 56 3080</p>
-                            </div>
+    <!-- Team / Success Stories Section -->
+    <section id="team" class="section">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <span class="badge">Our Members</span>
+                <h2 class="section-title">Mảnh Ghép Thành Công</h2>
+                <p class="section-subtitle">Mỗi thành viên dấn thân vào một mảng chuyên môn riêng biệt, cùng nhau tạo nên hệ sinh thái hoàn thiện.</p>
+                <div class="accent-line"></div>
+            </div>
+
+            <div class="team-container">
+                <!-- Mạnh Hiếu -->
+                <div class="team-card glass-card reveal">
+                    <div class="team-avatar-wrapper">MH</div>
+                    <div class="team-info">
+                        <h3>Mạnh Hiếu</h3>
+                        <div class="team-role">Quản Lý Cộng Đồng</div>
+                        <p class="team-bio">Nỗ lực không ngừng nghỉ kết nối các lập trình viên trẻ, phát triển những diễn đàn thảo luận sôi nổi và bổ ích tại CRF.</p>
+                        <div class="team-socials">
+                            <a href="#" class="team-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="team-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
                         </div>
                     </div>
                 </div>
 
-                <div class="md:w-1/2 bg-white p-8 rounded-lg shadow-md">
-                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Send Us a Message</h3>
-
-                    <form id="contact-form" class="space-y-6">
-                        <div>
-                            <label for="name" class="block text-gray-700 font-medium mb-2">Your Name</label>
-                            <input type="text" id="name" name="name"
-                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600"
-                                placeholder="Enter your name" required>
+                <!-- Quang Vinh -->
+                <div class="team-card glass-card reveal">
+                    <div class="team-avatar-wrapper">QV</div>
+                    <div class="team-info">
+                        <h3>Quang Vinh</h3>
+                        <div class="team-role">Chuyên Gia Kỹ Thuật</div>
+                        <p class="team-bio">Nghiên cứu sâu về kiến trúc hệ thống, phát triển các giải pháp hỗ trợ hạ tầng hiệu năng cao cho hệ sinh thái CRF.</p>
+                        <div class="team-socials">
+                            <a href="#" class="team-social-icon"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="team-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
                         </div>
+                    </div>
+                </div>
 
-                        <div>
-                            <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
-                            <input type="email" id="email" name="email"
-                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600"
-                                placeholder="Enter your email" required>
+                <!-- Việt Trung -->
+                <div class="team-card glass-card reveal">
+                    <div class="team-avatar-wrapper">VT</div>
+                    <div class="team-info">
+                        <h3>Việt Trung</h3>
+                        <div class="team-role">Giảng Viên Lập Trình</div>
+                        <p class="team-bio">Truyền cảm hứng học tập qua các bài giảng trực quan, đơn giản hóa các khái niệm công nghệ phức tạp cho học viên.</p>
+                        <div class="team-socials">
+                            <a href="#" class="team-social-icon"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="team-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
                         </div>
+                    </div>
+                </div>
 
-                        <div>
-                            <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
-                            <textarea id="message" name="message" rows="4"
-                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600"
-                                placeholder="Enter your message" required></textarea>
+                <!-- Thiên Phong -->
+                <div class="team-card glass-card reveal">
+                    <div class="team-avatar-wrapper">TP</div>
+                    <div class="team-info">
+                        <h3>Thiên Phong</h3>
+                        <div class="team-role">CEO & Founder</div>
+                        <p class="team-bio">Định hướng tầm nhìn chiến lược, xây dựng các mối quan hệ đối tác bền vững và dẫn dắt sứ mệnh kiến tạo tương lai của CRF.</p>
+                        <div class="team-socials">
+                            <a href="#" class="team-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="team-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                        <button type="submit"
-                            class="w-full bg-green-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-green-700 transition duration-300">Send
-                            Message</button>
+    <!-- Call to action & Join Form Section -->
+    <section id="contact" class="section bg-darker">
+        <div class="container">
+            <div class="cta-layout">
+                <div class="cta-text reveal">
+                    <span class="badge">Join the Playground</span>
+                    <h2 style="font-size: 2.5rem; line-height: 1.2; margin-bottom: 1.5rem;">Cùng Nhau Đi Xa Hơn</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                        Đừng chọn cách tốn 5 năm để tự xây một cái tên trong cô độc, khi bạn có thể đi cùng tập thể để làm điều đó hiệu quả hơn gấp bội.
+                    </p>
+                    <p style="color: var(--text-secondary); font-size: 1.05rem; font-weight: 600; color: var(--primary);">
+                        Tầm nhìn của bạn đến đâu, sân khấu của bạn sẽ lớn đến đó.
+                    </p>
+                    
+                    <ul class="cta-list">
+                        <li class="cta-list-item"><i class="fa-solid fa-check-double"></i> Trải nghiệm hệ sinh thái thương hiệu cộng hưởng lợi nhuận cao.</li>
+                        <li class="cta-list-item"><i class="fa-solid fa-check-double"></i> Tiếp cận tệp khán giả rộng lớn từ đối tác lớn.</li>
+                        <li class="cta-list-item"><i class="fa-solid fa-check-double"></i> Trao đổi, kết nối chuyên môn trực tiếp cùng Founder và chuyên gia.</li>
+                    </ul>
+                </div>
+
+                <div class="contact-form-card glass-card reveal">
+                    <h3 class="form-title">Đăng Ký Đồng Hành</h3>
+                    <form id="collaboration-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Họ và Tên</label>
+                            <input type="text" id="name" required class="form-input" placeholder="Nguyễn Văn A">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Địa chỉ Email</label>
+                            <input type="email" id="email" required class="form-input" placeholder="email@viethan.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="field" class="form-label">Lĩnh vực chuyên môn</label>
+                            <input type="text" id="field" required class="form-input" placeholder="Frontend Developer / Content Creator / ...">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Chia sẻ tầm nhìn hoặc khát vọng của bạn</label>
+                            <textarea id="message" rows="4" required class="form-textarea" placeholder="Hãy kể về mục tiêu phát triển của bạn..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Gửi Đề Xuất Hợp Tác</button>
                     </form>
                 </div>
             </div>
@@ -449,129 +466,61 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-12">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-                <div>
-                    <h3 class="text-xl font-semibold mb-4">CRF</h3>
-                    <p class="text-gray-400 mb-4">Coding Reshape Future Co. LTD</p>
-                    <p class="text-gray-400">Empowering the next generation of developers through education, community,
-                        and innovation.</p>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo-text">CRF<span>.</span></div>
+                    <p style="margin-bottom: 1.5rem;">Coding Reshape Future Co. LTD</p>
+                    <p>Bệ phóng vững chắc nâng tầm thương hiệu cá nhân của các lập trình viên tài năng thông qua sức mạnh truyền thông cộng hưởng.</p>
                 </div>
-
-                <div>
-                    <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
-                    <ul class="space-y-2">
-                        <li><a href="#home" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
-                        <li><a href="#about" class="text-gray-400 hover:text-white transition duration-300">About</a>
-                        </li>
-                        <li><a href="#services"
-                                class="text-gray-400 hover:text-white transition duration-300">Services</a></li>
-                        <li><a href="#community"
-                                class="text-gray-400 hover:text-white transition duration-300">Community</a></li>
-                        <li><a href="#contact"
-                                class="text-gray-400 hover:text-white transition duration-300">Contact</a></li>
+                
+                <div class="footer-col">
+                    <h3>Liên Kết Nhanh</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Trang Chủ</a></li>
+                        <li><a href="#about">Giới Thiệu</a></li>
+                        <li><a href="#manifesto">Lời Ngỏ</a></li>
+                        <li><a href="#comparison">Giải Pháp</a></li>
+                        <li><a href="#team">Mảnh Ghép</a></li>
                     </ul>
                 </div>
 
-                <div>
-                    <h3 class="text-xl font-semibold mb-4">Resources</h3>
-                    <ul class="space-y-2">
-                        <li><a href="https://blog.crfnetwork.com/" target="_blank"
-                                class="text-gray-400 hover:text-white transition duration-300">Blog</a></li>
-                        <li><a href="https://education.crfnetwork.com/" target="_blank"
-                                class="text-gray-400 hover:text-white transition duration-300">Education Platform</a>
-                        </li>
-                        <li><a href="https://github.com/codingreshapefuture/" target="_blank"
-                                class="text-gray-400 hover:text-white transition duration-300">GitHub</a></li>
-                        <li><a href="https://blog.crfnetwork.com/privacy-policy/" target="_blank"
-                                class="text-gray-400 hover:text-white transition duration-300">Privacy Policy</a></li>
+                <div class="footer-col">
+                    <h3>Tài Nguyên</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://blog.crfnetwork.com/" target="_blank">Technical Blog</a></li>
+                        <li><a href="https://education.crfnetwork.com/" target="_blank">E-Learning Platform</a></li>
+                        <li><a href="https://github.com/codingreshapefuture/" target="_blank">GitHub</a></li>
+                        <li><a href="https://blog.crfnetwork.com/privacy-policy/" target="_blank">Chính Sách Bảo Mật</a></li>
                     </ul>
                 </div>
 
-                <div>
-                    <h3 class="text-xl font-semibold mb-4">Connect With Us</h3>
-                    <div class="flex space-x-4 mb-4">
-                        <a href="https://www.facebook.com/codingreshapefuture/" target="_blank"
-                            class="text-gray-400 hover:text-white transition duration-300">
-                            <i class="fa-brands fa-facebook text-xl"></i>
-                        </a>
-                        <a href="https://www.youtube.com/@CodingReshapeFuture/" target="_blank"
-                            class="text-gray-400 hover:text-white transition duration-300">
-                            <i class="fa-brands fa-youtube text-xl"></i>
-                        </a>
-                        <a href="https://www.tiktok.com/@codingreshapefuture/" target="_blank"
-                            class="text-gray-400 hover:text-white transition duration-300">
-                            <i class="fa-brands fa-tiktok text-xl"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/company/codingreshapefuture/" target="_blank"
-                            class="text-gray-400 hover:text-white transition duration-300">
-                            <i class="fa-brands fa-linkedin text-xl"></i>
-                        </a>
-                    </div>
-                    <p class="text-gray-400">Subscribe to our newsletter for updates</p>
-                    <div class="mt-2 flex">
-                        <input type="email" placeholder="Your email"
-                            class="px-4 py-2 text-gray-700 rounded-l-lg focus:outline-none flex-grow">
-                        <button
-                            class="bg-green-600 text-white px-4 py-2 rounded-r-lg hover:bg-green-700 transition duration-300">
-                            <i class="fa-solid fa-paper-plane"></i>
-                        </button>
+                <div class="footer-col">
+                    <h3>Kết Nối Hợp Tác</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;"><i class="fa-solid fa-envelope" style="color: var(--primary); margin-right: 0.5rem;"></i> admin@crfnetwork.com</p>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;"><i class="fa-solid fa-phone" style="color: var(--primary); margin-right: 0.5rem;"></i> (+84) 967 56 3080</p>
+                    <p style="font-size: 0.9rem; margin-bottom: 1.5rem;"><i class="fa-solid fa-location-dot" style="color: var(--primary); margin-right: 0.5rem;"></i> 52 P. Hai Bà Trưng, Hoàn Kiếm, Hà Nội</p>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/codingreshapefuture/" target="_blank" class="team-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@CodingReshapeFuture/" target="_blank" class="team-social-icon"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@codingreshapefuture/" target="_blank" class="team-social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/company/codingreshapefuture/" target="_blank" class="team-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
                     </div>
                 </div>
             </div>
 
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
-                <p class="text-gray-400">&copy; 2023 CRF - Coding Reshape Future Co. LTD. All rights reserved.</p>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CRF - Coding Reshape Future Co. LTD. All rights reserved.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="https://www.crfnetwork.com/" target="_blank" style="color: var(--text-muted);">crfnetwork.com</a>
+                </div>
             </div>
         </div>
     </footer>
 
-    <script>
-        // Mobile menu toggle
-        const menuToggle = document.getElementById('menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-
-        menuToggle.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-
-                if (targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 70,
-                        behavior: 'smooth'
-                    });
-
-                    // Close mobile menu if open
-                    if (!mobileMenu.classList.contains('hidden')) {
-                        mobileMenu.classList.add('hidden');
-                    }
-                }
-            });
-        });
-
-        // Contact form submission
-        const contactForm = document.getElementById('contact-form');
-
-        contactForm.addEventListener('submit', function (e) {
-            e.preventDefault();
-
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const message = document.getElementById('message').value;
-
-            // This is a demo form - in a real implementation, you would send this data to a server
-            alert(`Thanks for contacting us, ${name}. But the contact form is a demo feature only! Please send us an email using your email ${email}`);
-            contactForm.reset();
-        });
-    </script>
+    <!-- JavaScript logic -->
+    <script src="./app.js"></script>
+</body>
 
 </html>
