@@ -62,6 +62,20 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // 3. Scroll Reveal Animations (Intersection Observer)
+    const revealTargetSection = (hash) => {
+        if (!hash || !hash.startsWith('#') || hash === '#') return;
+        try {
+            const targetSection = document.querySelector(hash);
+            if (targetSection) {
+                targetSection.querySelectorAll('.reveal').forEach(el => {
+                    el.classList.add('active');
+                });
+            }
+        } catch (e) {
+            console.error("Error revealing target section:", e);
+        }
+    };
+
     const revealElements = document.querySelectorAll('.reveal');
     const revealObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
@@ -71,12 +85,25 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }, {
-        threshold: 0.15,
-        rootMargin: '0px 0px -50px 0px'
+        threshold: 0.05,
+        rootMargin: '0px 0px -20px 0px'
     });
 
     revealElements.forEach(element => {
         revealObserver.observe(element);
+    });
+
+    // Immediately reveal elements if arriving via hash link or hash changes
+    revealTargetSection(window.location.hash);
+    window.addEventListener('hashchange', () => {
+        revealTargetSection(window.location.hash);
+    });
+
+    // Also trigger on local hash link clicks
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', () => {
+            revealTargetSection(link.getAttribute('href'));
+        });
     });
 
     // 4. Statistics Counter Animation
@@ -85,18 +112,20 @@ document.addEventListener('DOMContentLoaded', () => {
         const target = parseInt(element.getAttribute('data-target'), 10);
         const prefix = element.getAttribute('data-prefix') || '';
         const suffix = element.getAttribute('data-suffix') || '';
-        let current = 0;
         const duration = 1500; // 1.5 seconds
-        const stepTime = Math.max(Math.floor(duration / target), 15);
+        const startTime = performance.now();
         
-        const timer = setInterval(() => {
-            current += 1;
+        const updateCounter = (now) => {
+            const progress = Math.min((now - startTime) / duration, 1);
+            const current = Math.floor(progress * target);
             element.textContent = prefix + current + suffix;
-            if (current >= target) {
+            if (progress < 1) {
+                requestAnimationFrame(updateCounter);
+            } else {
                 element.textContent = prefix + target + suffix;
-                clearInterval(timer);
             }
-        }, stepTime);
+        };
+        requestAnimationFrame(updateCounter);
     };
 
     const manifestoSection = document.getElementById('manifesto');
