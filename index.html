@@ -36,7 +36,6 @@
                 <a href="#ecosystem" class="nav-link">Hệ Sinh Thái</a>
                 <a href="#manifesto" class="nav-link">Lời Ngỏ</a>
                 <a href="#courses" class="nav-link">Khóa Học</a>
-                <a href="#team" class="nav-link">Mảnh Ghép</a>
                 <a href="#contact" class="nav-link">Đồng Hành</a>
             </div>
 
@@ -69,16 +68,16 @@
                             <defs>
                                 <linearGradient id="glow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
                                     <stop offset="0%" stop-color="#62c431" stop-opacity="0.8" />
-                                    <stop offset="100%" stop-color="#7f1ddb" stop-opacity="0.3" />
+                                    <stop offset="100%" stop-color="#20c997" stop-opacity="0.3" />
                                 </linearGradient>
                             </defs>
                             <circle cx="100" cy="100" r="80" fill="none" stroke="url(#glow-grad)" stroke-width="1.5" stroke-dasharray="4,4"></circle>
                             <circle cx="100" cy="100" r="60" fill="none" stroke="#62c431" stroke-opacity="0.2" stroke-width="1"></circle>
                             <g fill="none" stroke="#62c431" stroke-opacity="0.6" stroke-width="1">
-                                <path d="M40,70 Q100,20 160,70" stroke="#7f1ddb"></path>
+                                <path d="M40,70 Q100,20 160,70" stroke="#20c997"></path>
                                 <path d="M40,130 Q100,180 160,130" stroke="#62c431"></path>
                                 <path d="M70,40 Q20,100 70,160" stroke="#62c431"></path>
-                                <path d="M130,40 Q180,100 130,160" stroke="#7f1ddb"></path>
+                                <path d="M130,40 Q180,100 130,160" stroke="#20c997"></path>
                             </g>
                             <image href="./icon.png" x="65" y="65" width="70" height="70"></image>
                             <circle cx="100" cy="100" r="35" fill="rgba(98, 196, 49, 0.05)" stroke="#62c431" stroke-width="0.5"></circle>
@@ -130,7 +129,7 @@
     <section id="ecosystem" class="section">
         <div class="container">
             <div class="section-title-wrapper reveal">
-                <span class="badge" style="background: rgba(127, 29, 219, 0.1); color: #c084fc; border: 1px solid rgba(127, 29, 219, 0.2);">CRF ECOSYSTEM MAP</span>
+                <span class="badge" style="background: rgba(var(--primary-rgb), 0.1); color: var(--primary); border: 1px solid rgba(var(--primary-rgb), 0.2);">CRF ECOSYSTEM MAP</span>
                 <h2 class="section-title">Hệ Sinh Thái Đa Nền Tảng</h2>
                 <p class="section-subtitle">Chúng tôi vận hành trên nhiều kênh số để xây dựng môi trường học tập, kết nối và hỗ trợ cộng đồng CNTT toàn diện nhất.</p>
                 <div class="accent-line"></div>
@@ -138,7 +137,7 @@
 
             <div class="ecosystem-grid reveal">
                 <!-- Node 1: Youtube -->
-                <div class="ecosystem-node">
+                <div class="ecosystem-node highlight-node">
                     <span class="ecosystem-badge">23k+ Subs</span>
                     <div class="ecosystem-icon"><i class="fa-brands fa-youtube"></i></div>
                     <h4>CRF YouTube</h4>
@@ -147,7 +146,7 @@
                 </div>
 
                 <!-- Node 2: Facebook Group -->
-                <div class="ecosystem-node">
+                <div class="ecosystem-node highlight-node">
                     <span class="ecosystem-badge">260k+ Members</span>
                     <div class="ecosystem-icon"><i class="fa-solid fa-users"></i></div>
                     <h4>Facebook Group</h4>
@@ -156,7 +155,7 @@
                 </div>
 
                 <!-- Node 3: Technical Blog -->
-                <div class="ecosystem-node">
+                <div class="ecosystem-node highlight-node">
                     <span class="ecosystem-badge">2k+ Members</span>
                     <div class="ecosystem-icon"><i class="fa-solid fa-blog"></i></div>
                     <h4>Technical Blog</h4>
@@ -183,7 +182,7 @@
                 </div>
 
                 <!-- Node 6: Fanpage -->
-                <div class="ecosystem-node">
+                <div class="ecosystem-node highlight-node">
                     <span class="ecosystem-badge">Official News</span>
                     <div class="ecosystem-icon"><i class="fa-brands fa-square-facebook"></i></div>
                     <h4>CRF Fanpage</h4>
@@ -240,155 +239,118 @@
                         
                         <p>Khi bạn có một tầm nhìn đủ rộng, bạn sẽ hiểu được sức mạnh khổng lồ của <strong>Truyền thông cộng hưởng (Synergistic Branding)</strong>.</p>
 
-                        <div class="manifesto-highlight-quote">
-                            "Đi một mình có thể nhanh, nhưng để tạo ra tiếng vang sâu rộng và bền vững, bạn cần cộng hưởng xã hội."
+                        <div class="manifesto-section">
+                            <h4 class="manifesto-section-title"><span class="text-gradient">1.</span> Sự thật về con đường đi một mình</h4>
+                            <p>Gần một thập kỷ quan sát, cọ xát với ngành truyền thông và làm việc cùng nhiều chuyên gia đầu ngành, tôi nhận ra một sự thật phũ phàng: Việc tự xây dựng Thương hiệu cá nhân (Personal Brand) từ con số 0 là một con đường cực kỳ dốc. Ngay cả khi bạn may mắn có một nội dung "viral", nếu thiếu đi một bệ phóng cộng đồng vững chắc (Community Brand), sự nổi tiếng đó rất dễ bay hơi và hiếm khi tạo ra sức nặng chuyển đổi thực sự.</p>
+                            <p>Theo báo cáo của Ping Network về nền kinh tế sáng tạo, <em>"Sáng tạo nội dung chỉ là một phần của hành trình"</em>. Đi một mình đồng nghĩa với việc bạn phải gồng gánh tất cả: từ ý tưởng, sản xuất, tối ưu hóa đa nền tảng, đến việc đàm phán hợp đồng thương mại và quản trị rủi ro. Đó là lý do những nhà phát triển thông minh chọn đứng trong một hệ sinh thái (Media Partner/MCN) để có người "đỡ đần" cơ sở hạ tầng.</p>
+                            <p>Hãy nhìn cách nền tảng Schannel hợp tác cùng Cục Thông tin đối ngoại quảng bá Bảo tàng Lịch sử Quân sự Việt Nam đạt hơn 10 triệu lượt xem chỉ với 15 nội dung. Đó là ngưỡng lan tỏa mà một cá nhân đơn độc cực kỳ khó để tự chạm tới nếu không có sức mạnh cộng hưởng. Đi một mình có thể nhanh, nhưng để tạo ra tiếng vang sâu rộng và bền vững, bạn cần "cộng hưởng xã hội".</p>
                         </div>
 
-                        <p>Gần một thập kỷ quan sát, cọ xát với ngành truyền thông và làm việc cùng nhiều chuyên gia đầu ngành, tôi nhận ra một sự thật phũ phàng: Việc tự xây dựng Thương hiệu cá nhân (Personal Brand) từ con số 0 là một con đường cực kỳ dốc. Ngay cả khi bạn may mắn có một nội dung "viral", nếu thiếu đi một bệ phóng cộng đồng vững chắc (Community Brand), sự nổi tiếng đó rất dễ bay hơi và hiếm khi tạo ra sức nặng chuyển đổi thực sự.</p>
-                        
-                        <p>Đứng trong một hệ sinh thái (Media Partner/MCN) giúp bạn có người "đỡ đần" cơ sở hạ tầng, từ ý tưởng, sản xuất, tối ưu hóa đa nền tảng đến đàm phán thương mại và quản trị rủi ro.</p>
-                        
-                        <p>Đó cũng chính là triết lý cốt lõi mà tôi và những người cộng sự đang theo đuổi tại <strong>Coding Reshape Future (CRF)</strong>. Chúng tôi không đúc mọi người vào chung một khuôn. Thay vào đó, các bạn được trao quyền làm chủ và hoàn toàn chủ động định hướng sự phát triển dựa trên chính điểm mạnh độc bản của mình.</p>
-                        
-                        <p>Chính cái "title" là nhân sự CRF, cộng hưởng cùng danh tiếng của tổ chức, là một chứng chỉ bảo chứng năng lực, giúp từng thành viên tự tin khẳng định vị thế, mở rộng tệp khán giả và xây dựng Personal Brand sắc bén. <strong>Bạn dùng uy tín tổ chức bẩy bản thân lên, và ngược lại, thành tựu của bạn tiếp tục làm giàu thêm cho danh tiếng chung. Đó là vòng lặp cùng thắng.</strong></p>
+                        <div class="manifesto-section">
+                            <h4 class="manifesto-section-title"><span class="text-gradient">2.</span> Bệ phóng từ sự thấu hiểu cộng đồng</h4>
+                            <p>Đó cũng chính là triết lý cốt lõi mà tôi và những người cộng sự đang theo đuổi tại <strong>Coding Reshape Future (CRF)</strong>.</p>
+                            <p>Dù CRF khởi điểm là một tổ chức phi lợi nhuận (Non-profit Organization), nhưng qua hành trình nỗ lực cống hiến bền bỉ cho cộng đồng CNTT tính đến năm 2026 này, chúng tôi đã tích lũy được khối lượng <em>"Community Insight"</em> vô cùng sâu sắc cùng mạng lưới networking đối tác lớn. Chúng tôi hiểu thị trường cần gì, và dùng chính sức mạnh đó làm bệ phóng cho từng cá nhân tỏa sáng.</p>
+                            <p>Tại CRF, tôi luôn tin rằng mỗi người là một mảnh ghép độc bản với thế mạnh riêng biệt. Chúng tôi không đúc mọi người vào chung một khuôn. Thay vào đó, các bạn được trao quyền làm chủ và hoàn toàn chủ động định hướng sự phát triển dựa trên chính điểm mạnh của mình.</p>
+                        </div>
+
+                        <div class="manifesto-section">
+                            <h4 class="manifesto-section-title"><span class="text-gradient">3.</span> Vòng lặp cùng thắng và những con số biết nói</h4>
+                            <p>Nếu bạn đọc bài chia sẻ tâm huyết mới đây trên feed của Mạnh Hiếu kể về hành trình và sự nỗ lực của cậu ấy tại cộng đồng, hay nhìn vào con đường của Quang Vinh, Việt Trung và cả chính tôi – bạn sẽ thấy mỗi người dấn thân vào một mảng chuyên môn, một ngách nội dung riêng và là một mảnh ghép thành công.</p>
+                            <p>Nhưng điểm chung của chúng tôi là gì?</p>
+                            <p style="padding-left: 1rem; border-left: 2px solid var(--primary); margin: 0.5rem 0; font-style: italic;">
+                                • Chúng tôi học hỏi lẫn nhau.<br>
+                                • Chúng tôi khai thác tối đa tài nguyên và tiềm năng từ môi trường của CRF.<br>
+                                • Và đơn giản nhất: Chúng tôi cùng tự hào mang trên mình chức danh "Quản lý/Người của CRF".
+                            </p>
+                            <p>Chính cái "title" ấy, cộng hưởng cùng danh tiếng của tổ chức, là một chứng chỉ bảo chứng năng lực, giúp từng thành viên tự tin khẳng định vị thế, mở rộng tệp khán giả và xây dựng một Personal Brand cực kỳ sắc bén. Bạn dùng uy tín của tổ chức để bẩy bản thân lên, và ngược lại, thành tựu của bạn tiếp tục làm giàu thêm cho danh tiếng chung. Đó là một vòng lặp cùng thắng.</p>
+                            
+                            <p>Các số liệu toàn cầu gần đây đã chứng minh sức mạnh của mô hình này:</p>
+                            <ul style="list-style-type: none; padding-left: 0; display: flex; flex-direction: column; gap: 0.75rem; margin: 1rem 0;">
+                                <li style="display: flex; gap: 0.5rem; align-items: flex-start;">
+                                    <i class="fa-solid fa-square-poll-vertical" style="color: var(--primary); margin-top: 0.25rem;"></i>
+                                    <span>Thống kê từ chuyên trang <strong>Forbes / DSMN8</strong> chỉ ra: <strong>84%</strong> người tiêu dùng tin rằng danh tiếng của một tổ chức được củng cố và định hình nhờ chính thương hiệu cá nhân của đội ngũ nhân sự.</span>
+                                </li>
+                                <li style="display: flex; gap: 0.5rem; align-items: flex-start;">
+                                    <i class="fa-solid fa-chart-line" style="color: var(--primary); margin-top: 0.25rem;"></i>
+                                    <span>Nghiên cứu từ <strong>Hinge Marketing</strong> khẳng định: Những chuyên gia đạt ngưỡng "Global Superstar" (có thương hiệu cá nhân kết hợp cùng bệ phóng tổ chức có độ phủ sóng lớn) sở hữu mức thù lao và khả năng tạo ra giá trị chuyển đổi cao gấp <strong>13 lần</strong> so với những người có năng lực tương đương nhưng chỉ đi một mình trong im lặng.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="manifesto-section">
+                            <h4 class="manifesto-section-title"><span class="text-gradient">4.</span> Lời mời gọi đến những người cùng chung tầm nhìn</h4>
+                            <p>Thị trường công nghệ luôn biến động, nhưng giá trị của một <em>"Thương hiệu cộng đồng" (Community Brand)</em> thì luôn sinh lời. Nếu bạn là một cá nhân trong ngành IT có khát vọng, có năng lực, đừng chọn cách tốn 5 năm để tự xây một cái tên trong cô độc, khi bạn có thể đi cùng một tập thể để làm điều đó hiệu quả hơn gấp bội.</p>
+                            <p>Hãy bước vào sân chơi này cùng chúng tôi. Trở thành một phần của CRF, chung tay xây dựng cộng đồng CNTT vững mạnh, và quan trọng nhất: Được hưởng lợi trực tiếp từ sức mạnh branding, mạng lưới networking của các đối tác lớn và toàn bộ hệ sinh thái mà CRF đang sở hữu.</p>
+                            
+                            <div class="manifesto-highlight-quote" style="margin-top: 2rem;">
+                                "Tầm nhìn của bạn đến đâu, sân khấu của bạn sẽ lớn đến đó."
+                            </div>
+                        </div>
 
                         <div class="manifesto-signature">
                             <span class="signature-name">Thiên Phong</span>
                             <span class="signature-title">CEO & Founder, Coding Reshape Future</span>
                         </div>
+                        
+                        <div class="manifesto-footnotes" style="font-size: 0.75rem; color: var(--text-muted); border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 1rem; margin-top: 2rem;">
+                            <em>(Nguồn tham khảo số liệu được sử dụng trong lập luận: Hinge Marketing "Visible Expertise Report" về sức mạnh thu nhập của Personal Brand; DSMN8/Forbes Report về mức độ ảnh hưởng của nhân sự đến danh tiếng công ty; Báo cáo từ hệ sinh thái Ping Network về mô hình MCN).</em>
+                        </div>
                     </div>
                 </div>
 
                 <div class="manifesto-side">
-                    <div class="info-card glass-card reveal">
-                        <h4 class="info-card-title"><i class="fa-solid fa-lightbulb"></i> Bài học đi đường dài</h4>
-                        <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1rem;">
-                            Sáng tạo nội dung hoặc viết mã chỉ là một phần rất nhỏ của hành trình. Cơ sở hạ tầng và bệ đỡ cộng đồng mới là điều giữ bạn phát triển vững bền.
+                    <!-- Case Study Card -->
+                    <div class="info-card glass-card reveal" style="border-left: 3px solid var(--primary);">
+                        <span style="font-size: 0.7rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em; display: inline-block; margin-bottom: 0.5rem;">CASE STUDY THỰC TẾ</span>
+                        <h4 class="info-card-title" style="font-size: 1.1rem; margin-bottom: 0.75rem;"><i class="fa-solid fa-bullhorn"></i> Chiến Dịch Schannel</h4>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.4;">
+                            Hợp tác quảng bá Bảo tàng Lịch sử Quân sự Việt Nam cùng Cục Thông tin đối ngoại đạt cột mốc ấn tượng:
                         </p>
-                        <p style="font-size: 0.95rem; color: var(--text-secondary);">
-                            Sự cộng hưởng giữa cá nhân và tổ chức tạo ra đòn bẩy uy tín kép.
+                        <div style="display: flex; gap: 1rem; align-items: center; margin-top: 1rem;">
+                            <div style="flex: 1; background: rgba(255, 255, 255, 0.02); padding: 0.75rem; border-radius: 8px; border: 1px solid var(--border-color); text-align: center;">
+                                <div style="font-size: 1.5rem; font-weight: 800; color: var(--primary);" class="stat-counter" data-target="10" data-suffix="M+">10M+</div>
+                                <div style="font-size: 0.65rem; color: var(--text-muted); font-weight: 600;">LƯỢT XEM</div>
+                            </div>
+                            <div style="flex: 1; background: rgba(255, 255, 255, 0.02); padding: 0.75rem; border-radius: 8px; border: 1px solid var(--border-color); text-align: center;">
+                                <div style="font-size: 1.5rem; font-weight: 800; color: var(--secondary);" class="stat-counter" data-target="15">15</div>
+                                <div style="font-size: 0.65rem; color: var(--text-muted); font-weight: 600;">NỘI DUNG</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stats Highlights Card -->
+                    <div class="info-card glass-card reveal" style="border-left: 3px solid var(--secondary);">
+                        <span style="font-size: 0.7rem; font-weight: 700; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.05em; display: inline-block; margin-bottom: 0.5rem;">SỐ LIỆU BẢO CHỨNG</span>
+                        <h4 class="info-card-title" style="font-size: 1.1rem; margin-bottom: 0.75rem;"><i class="fa-solid fa-chart-line"></i> Đòn Bẩy Uy Tín</h4>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.4;">
+                            Tác động kép giữa thương hiệu cá nhân và bệ phóng của tổ chức:
                         </p>
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                            <div style="display: flex; align-items: center; gap: 0.75rem; background: rgba(255, 255, 255, 0.02); padding: 0.5rem 0.75rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                                <span style="font-size: 1.3rem; font-weight: 800; color: var(--primary); min-width: 60px; display: inline-block;" class="stat-counter" data-target="84" data-suffix="%">84%</span>
+                                <span style="font-size: 0.7rem; color: var(--text-secondary); line-height: 1.2;">Tin tưởng danh tiếng tổ chức qua nhân sự (Forbes)</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.75rem; background: rgba(255, 255, 255, 0.02); padding: 0.5rem 0.75rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                                <span style="font-size: 1.3rem; font-weight: 800; color: var(--secondary); min-width: 60px; display: inline-block;" class="stat-counter" data-target="13" data-suffix="x">13x</span>
+                                <span style="font-size: 0.7rem; color: var(--text-secondary); line-height: 1.2;">Thu nhập & giá trị chuyên gia bệ phóng (Hinge)</span>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="info-card glass-card reveal">
-                        <h4 class="info-card-title"><i class="fa-solid fa-chart-line"></i> Sức mạnh cộng hưởng</h4>
-                        <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1rem;">
-                            Ví dụ điển hình từ Schannel hợp tác cùng Cục Thông tin đối ngoại quảng bá Bảo tàng Lịch sử Quân sự Việt Nam đạt <strong>hơn 10 triệu lượt xem</strong> chỉ với 15 nội dung.
-                        </p>
-                        <p style="font-size: 0.95rem; color: var(--text-secondary);">
-                            Đây là ngưỡng lan tỏa mà một cá nhân đơn độc cực kỳ khó chạm tới nếu không đứng trong một hệ sinh thái.
-                        </p>
+                    <!-- Comparison Quick Card -->
+                    <div class="info-card glass-card reveal" style="border-left: 3px solid rgba(255, 255, 255, 0.2);">
+                        <h4 class="info-card-title" style="font-size: 1.1rem; margin-bottom: 0.75rem;"><i class="fa-solid fa-shield-halved"></i> Lựa Chọn Hành Trình</h4>
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                            <div style="font-size: 0.8rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <strong style="color: #ef4444;"><i class="fa-solid fa-circle-xmark"></i> TỰ ĐI MỘT MÌNH</strong>
+                                <p style="font-size: 0.75rem; color: var(--text-muted); margin: 0.2rem 0 0;">Quá tải vận hành hạ tầng, nổi tiếng ngắn hạn dễ bay hơi.</p>
+                            </div>
+                            <div style="font-size: 0.8rem;">
+                                <strong style="color: var(--primary);"><i class="fa-solid fa-circle-check"></i> ĐI CÙNG CRF</strong>
+                                <p style="font-size: 0.75rem; color: var(--text-muted); margin: 0.2rem 0 0;">Thừa hưởng bệ phóng danh tiếng kép, tập trung 100% chuyên môn.</p>
+                            </div>
+                        </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Statistics Section -->
-    <section id="stats" class="section bg-darker">
-        <div class="container">
-            <div class="stats-dashboard">
-                <div class="reveal">
-                    <span class="badge">Data & Reports</span>
-                    <h2 style="font-size: 2.2rem; margin-bottom: 1.5rem; line-height: 1.2;">Những Con Số Bảo Chứng Sức Mạnh Tổ Chức</h2>
-                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
-                        Các số liệu nghiên cứu toàn cầu đã chứng minh sức mạnh của mô hình cộng hưởng giữa Thương hiệu cá nhân và Bệ phóng tổ chức.
-                    </p>
-                    <p style="color: var(--text-muted); font-size: 0.9rem; border-left: 2px solid var(--primary); padding-left: 1rem; margin-bottom: 2rem;">
-                        Nguồn tham khảo: Hinge Marketing "Visible Expertise Report", DSMN8/Forbes Report về mức độ ảnh hưởng của nhân sự, và Báo cáo mô hình MCN từ Ping Network.
-                    </p>
-                </div>
-
-                <div class="stats-grid">
-                    <div class="stat-card glass-card reveal">
-                        <div class="stat-number" data-target="84">84%</div>
-                        <div class="stat-label">Củng Cố Danh Tiếng</div>
-                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">Người tiêu dùng tin rằng danh tiếng tổ chức được định hình nhờ thương hiệu cá nhân của đội ngũ nhân sự.</p>
-                        <div class="stat-source">Forbes / DSMN8</div>
-                    </div>
-
-                    <div class="stat-card glass-card reveal">
-                        <div class="stat-number" data-target="13">13x</div>
-                        <div class="stat-label">Thu Nhập & Chuyển Đổi</div>
-                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">Chuyên gia "Global Superstar" có bệ phóng tổ chức sở hữu mức thù lao cao gấp 13 lần người đi một mình.</p>
-                        <div class="stat-source">Hinge Marketing</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Solo vs Ecosystem Comparison Section -->
-    <section id="comparison" class="section">
-        <div class="container">
-            <div class="section-title-wrapper reveal">
-                <span class="badge">Strategic Comparison</span>
-                <h2 class="section-title">Hai Con Đường Phát Triển</h2>
-                <p class="section-subtitle">So sánh khách quan giữa việc tự xây dựng thương hiệu đơn độc và phát triển cùng hệ sinh thái CRF.</p>
-                <div class="accent-line"></div>
-            </div>
-
-            <div class="comparison-grid">
-                <!-- Solo Card -->
-                <div class="comparison-card solo glass-card reveal">
-                    <div class="comparison-card-header">
-                        <i class="fa-solid fa-user-slash"></i>
-                        <h3 class="comparison-card-title">Tự Đi Một Mình</h3>
-                    </div>
-                    <ul class="comparison-list">
-                        <li class="comparison-item">
-                            <i class="fa-solid fa-circle-xmark"></i>
-                            <div class="comparison-item-text">
-                                <h5>Độ Dốc Cực Kỳ Lớn</h5>
-                                <p>Xây dựng thương hiệu cá nhân từ số 0 đòi hỏi lượng tài nguyên khổng lồ và thời gian kéo dài.</p>
-                            </div>
-                        </li>
-                        <li class="comparison-item">
-                            <i class="fa-solid fa-circle-xmark"></i>
-                            <div class="comparison-item-text">
-                                <h5>Quá Tải Vận Hành</h5>
-                                <p>Phải gồng gánh tất cả: từ lên ý tưởng, sản xuất, tối ưu đa nền tảng, đàm phán hợp đồng thương mại đến quản trị rủi ro.</p>
-                            </div>
-                        </li>
-                        <li class="comparison-item">
-                            <i class="fa-solid fa-circle-xmark"></i>
-                            <div class="comparison-item-text">
-                                <h5>Nổi Tiếng Dễ Bay Hơi</h5>
-                                <p>Nội dung viral nhất thời thiếu đi bệ đỡ cộng đồng bền vững sẽ nhanh chóng giảm tương tác và khó tạo chuyển đổi thực tế.</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Ecosystem Card -->
-                <div class="comparison-card ecosystem glass-card reveal">
-                    <div class="comparison-card-header">
-                        <i class="fa-solid fa-users-viewfinder"></i>
-                        <h3 class="comparison-card-title">Hệ Sinh Thái CRF</h3>
-                    </div>
-                    <ul class="comparison-list">
-                        <li class="comparison-item">
-                            <i class="fa-solid fa-circle-check"></i>
-                            <div class="comparison-item-text">
-                                <h5>Đỡ Đần Cơ Sở Hạ Tầng</h5>
-                                <p>CRF lo liệu và hỗ trợ nền tảng vận hành giúp bạn tập trung hoàn toàn vào chuyên môn sáng tạo và phát triển giá trị cốt lõi.</p>
-                            </div>
-                        </li>
-                        <li class="comparison-item">
-                            <i class="fa-solid fa-circle-check"></i>
-                            <div class="comparison-item-text">
-                                <h5>Bảo Chứng Năng Lực</h5>
-                                <p>Danh tiếng của tổ chức là chứng chỉ gián tiếp khẳng định vị thế, mở rộng tệp khán giả nhanh gấp nhiều lần.</p>
-                            </div>
-                        </li>
-                        <li class="comparison-item">
-                            <i class="fa-solid fa-circle-check"></i>
-                            <div class="comparison-item-text">
-                                <h5>Được Trao Quyền Tuyệt Đối</h5>
-                                <p>Chúng tôi không đúc bạn vào chung một khuôn. Bạn hoàn toàn chủ động định hình hướng đi dựa trên thế mạnh cá nhân.</p>
-                            </div>
-                        </li>
-                    </ul>
                 </div>
             </div>
         </div>
@@ -398,7 +360,7 @@
     <section id="courses" class="section bg-darker">
         <div class="container">
             <div class="section-title-wrapper reveal">
-                <span class="badge" style="background: rgba(98, 196, 49, 0.1); color: var(--primary); border: 1px solid rgba(98, 196, 49, 0.2);">CRF EDUCATION</span>
+                <span class="badge" style="background: rgba(var(--primary-rgb), 0.1); color: var(--primary); border: 1px solid rgba(var(--primary-rgb), 0.2);">CRF EDUCATION</span>
                 <h2 class="section-title">Khóa Học Thực Chiến</h2>
                 <p class="section-subtitle">Chương trình đào tạo ngắn hạn, thực hành hướng dự án (Project-Based) giúp bạn chuẩn bị tốt nhất hành trang sự nghiệp.</p>
                 <div class="accent-line"></div>
@@ -587,7 +549,7 @@
                 <!-- Credentials / Verification Card -->
                 <div class="verification-highlight-card glass-card reveal" style="margin-top: 3rem; padding: 2.5rem; border-radius: 18px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;">
                     <div style="flex: 1; min-width: 300px;">
-                        <span class="badge" style="background: rgba(127, 29, 219, 0.1); color: #c084fc; border: 1px solid rgba(127, 29, 219, 0.2); margin-bottom: 1rem; display: inline-block;">VERIFY CREDENTIALS</span>
+                        <span class="badge" style="background: rgba(var(--secondary-rgb), 0.1); color: #a7f3d0; border: 1px solid rgba(var(--secondary-rgb), 0.2); margin-bottom: 1rem; display: inline-block;">VERIFY CREDENTIALS</span>
                         <h3 style="font-size: 1.6rem; margin-bottom: 0.75rem; font-weight: 700; color: var(--text-primary);">Xác Thực Chứng Chỉ Học Viên</h3>
                         <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.5; margin-bottom: 0;">
                             Học viên hoàn thành khóa học thực chiến của CRF được cấp chứng chỉ số định danh độc bản. Nhà tuyển dụng và đối tác có thể dễ dàng xác thực năng lực trực tuyến qua cổng dữ liệu chính thức.
@@ -601,75 +563,7 @@
         </div>
     </section>
 
-    <!-- Team / Success Stories Section -->
-    <section id="team" class="section">
-        <div class="container">
-            <div class="section-title-wrapper reveal">
-                <span class="badge">Our Members</span>
-                <h2 class="section-title">Mảnh Ghép Thành Công</h2>
-                <p class="section-subtitle">Mỗi thành viên dấn thân vào một mảng chuyên môn riêng biệt, cùng nhau tạo nên hệ sinh thái hoàn thiện.</p>
-                <div class="accent-line"></div>
-            </div>
 
-            <div class="team-container">
-                <!-- Mạnh Hiếu -->
-                <div class="team-card glass-card reveal">
-                    <div class="team-avatar-wrapper">MH</div>
-                    <div class="team-info">
-                        <h3>Mạnh Hiếu</h3>
-                        <div class="team-role">Quản Lý Cộng Đồng</div>
-                        <p class="team-bio">Nỗ lực không ngừng nghỉ kết nối các lập trình viên trẻ, phát triển những diễn đàn thảo luận sôi nổi và bổ ích tại CRF.</p>
-                        <div class="team-socials">
-                            <a href="#" class="team-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
-                            <a href="#" class="team-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Quang Vinh -->
-                <div class="team-card glass-card reveal">
-                    <div class="team-avatar-wrapper">QV</div>
-                    <div class="team-info">
-                        <h3>Quang Vinh</h3>
-                        <div class="team-role">Chuyên Gia Kỹ Thuật</div>
-                        <p class="team-bio">Nghiên cứu sâu về kiến trúc hệ thống, phát triển các giải pháp hỗ trợ hạ tầng hiệu năng cao cho hệ sinh thái CRF.</p>
-                        <div class="team-socials">
-                            <a href="#" class="team-social-icon"><i class="fa-brands fa-github"></i></a>
-                            <a href="#" class="team-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Việt Trung -->
-                <div class="team-card glass-card reveal">
-                    <div class="team-avatar-wrapper">VT</div>
-                    <div class="team-info">
-                        <h3>Việt Trung</h3>
-                        <div class="team-role">Giảng Viên Lập Trình</div>
-                        <p class="team-bio">Truyền cảm hứng học tập qua các bài giảng trực quan, đơn giản hóa các khái niệm công nghệ phức tạp cho học viên.</p>
-                        <div class="team-socials">
-                            <a href="#" class="team-social-icon"><i class="fa-brands fa-youtube"></i></a>
-                            <a href="#" class="team-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Thiên Phong -->
-                <div class="team-card glass-card reveal">
-                    <div class="team-avatar-wrapper">TP</div>
-                    <div class="team-info">
-                        <h3>Thiên Phong</h3>
-                        <div class="team-role">CEO & Founder</div>
-                        <p class="team-bio">Định hướng tầm nhìn chiến lược, xây dựng các mối quan hệ đối tác bền vững và dẫn dắt sứ mệnh kiến tạo tương lai của CRF.</p>
-                        <div class="team-socials">
-                            <a href="#" class="team-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
-                            <a href="#" class="team-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- Call to action & Join Form Section -->
     <section id="contact" class="section bg-darker">
