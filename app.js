@@ -142,49 +142,36 @@ document.addEventListener('DOMContentLoaded', () => {
         statsObserver.observe(manifestoSection);
     }
 
-    // 5. Dynamic Collaboration Form Submission
+    // 5. Collaboration Form Submission (delivered to the CRF marketing inbox)
+    const CONTACT_EMAIL = 'marketting@crfnetwork.com';
     const colForm = document.getElementById('collaboration-form');
     if (colForm) {
+        const formStatus = document.getElementById('form-status');
+
         colForm.addEventListener('submit', (e) => {
             e.preventDefault();
-            
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const field = document.getElementById('field').value;
-            
-            // Dynamic card replacement for a premium feedback loop
-            const card = colForm.closest('.contact-form-card');
-            if (card) {
-                card.style.opacity = '0';
-                card.style.transform = 'translateY(10px)';
-                
-                setTimeout(() => {
-                    card.innerHTML = `
-                        <div style="text-align: center; padding: 2rem 0;">
-                            <div style="width: 80px; height: 80px; background: rgba(var(--primary-rgb), 0.1); border: 2px solid var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; color: var(--primary); font-size: 2.5rem; animation: pulse-glow 2s infinite;">
-                                <i class="fa-solid fa-check"></i>
-                            </div>
-                            <h3 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-primary);">Đăng Ký Thành Công!</h3>
-                            <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1rem; line-height: 1.6;">
-                                Chào <strong>${name}</strong>, chúng tôi đã nhận được thông tin đăng ký đồng hành trong lĩnh vực <strong>${field}</strong>.
-                            </p>
-                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">
-                                Hệ thống đã lưu trữ email <strong>${email}</strong>. CEO Thiên Phong và đội ngũ quản lý CRF sẽ liên hệ trực tiếp với bạn qua email trong vòng 24-48 giờ làm việc.
-                            </p>
-                            <button id="btn-back-form" class="btn btn-secondary">Quay lại</button>
-                        </div>
-                    `;
-                    card.style.opacity = '1';
-                    card.style.transform = 'translateY(0)';
-                    
-                    // Allow re-submitting if needed
-                    const backBtn = document.getElementById('btn-back-form');
-                    if (backBtn) {
-                        backBtn.addEventListener('click', () => {
-                            window.location.reload();
-                        });
-                    }
-                }, 300);
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const field = document.getElementById('field').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            const subject = `[CRF] Đăng ký đồng hành - ${name} (${field})`;
+            const body = [
+                `Họ và tên: ${name}`,
+                `Email: ${email}`,
+                `Lĩnh vực: ${field}`,
+                '',
+                'Chia sẻ:',
+                message
+            ].join('\n');
+
+            // Hand the request to the visitor's mail client, pre-addressed to CRF
+            window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+            if (formStatus) {
+                formStatus.textContent = `Đã mở ứng dụng email với nội dung điền sẵn, gửi tới ${CONTACT_EMAIL}. Nếu ứng dụng không mở, hãy nhắn tin cho fanpage CRF hoặc email trực tiếp cho chúng tôi.`;
+                formStatus.classList.add('is-visible');
             }
         });
     }
@@ -215,20 +202,3 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
-
-// Extra style animation definition
-const styleSheet = document.createElement("style");
-styleSheet.textContent = `
-@keyframes pulse-glow {
-    0% {
-        box-shadow: 0 0 0 0 rgba(var(--primary-rgb), 0.4);
-    }
-    70% {
-        box-shadow: 0 0 0 15px rgba(var(--primary-rgb), 0);
-    }
-    100% {
-        box-shadow: 0 0 0 0 rgba(var(--primary-rgb), 0);
-    }
-}
-`;
-document.head.appendChild(styleSheet);

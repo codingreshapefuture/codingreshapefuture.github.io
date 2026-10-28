@@ -1015,6 +1015,68 @@ header {
     resize: none;
 }
 
+.form-hint {
+    font-size: 0.85rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.form-hint a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.form-status {
+    display: none;
+    margin-top: 1rem;
+    padding: 0.9rem 1.1rem;
+    border: 1px solid rgba(var(--primary-rgb), 0.35);
+    background: rgba(var(--primary-rgb), 0.08);
+    border-radius: 10px;
+    color: var(--text-primary);
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+.form-status.is-visible {
+    display: block;
+}
+
+/* Direct contact shortcuts (fanpage + email) */
+.contact-direct {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.75rem;
+}
+
+.contact-direct-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    background: rgba(var(--primary-rgb), 0.05);
+    transition: var(--transition-fast);
+}
+
+.contact-direct-link:hover {
+    border-color: var(--border-hover);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.contact-direct-link i {
+    color: var(--primary);
+}
+
 /* Footer Section */
 .footer {
     background-color: #03050a;
