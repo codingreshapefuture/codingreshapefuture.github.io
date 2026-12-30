@@ -1677,3 +1677,135 @@ header {
         grid-template-columns: 1fr;
     }
 }
+
+/* Learning paths on the home page */
+.track-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.track-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.track-card h3 {
+    font-size: 1.2rem;
+}
+
+.track-card h3 i {
+    color: var(--primary);
+    margin-right: 0.4rem;
+}
+
+.track-card ul {
+    padding-left: 1.1rem;
+    flex: 1;
+    font-size: 0.95rem;
+}
+
+.track-card li {
+    margin-bottom: 0.5rem;
+}
+
+.track-card li a:hover {
+    color: var(--primary);
+}
+
+/* Text pages: privacy policy, learning paths, 404 */
+.page {
+    max-width: 860px;
+    padding-top: calc(var(--nav-height) + 3.5rem);
+    padding-bottom: 5rem;
+}
+
+.page h1 {
+    font-size: 2.3rem;
+    line-height: 1.25;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.page h2 {
+    font-size: 1.6rem;
+    color: var(--text-primary);
+    margin: 3rem 0 1rem;
+    scroll-margin-top: calc(var(--nav-height) + 1rem);
+}
+
+.page h3 {
+    font-size: 1.12rem;
+    color: var(--text-primary);
+    margin: 1.5rem 0 0.4rem;
+}
+
+.page p {
+    margin-bottom: 1rem;
+    line-height: 1.75;
+}
+
+.page ul {
+    margin-bottom: 1rem;
+    padding-left: 1.4rem;
+}
+
+.page li {
+    margin-bottom: 0.45rem;
+    line-height: 1.7;
+}
+
+.page main a,
+.page-toc a {
+    color: var(--primary);
+}
+
+.page main a:hover {
+    text-decoration: underline;
+}
+
+.page main a.btn-primary {
+    color: #fff;
+}
+
+.page code {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 4px;
+    padding: 0.1rem 0.35rem;
+}
+
+.page-note {
+    border-left: 2px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--text-muted);
+}
+
+.page-toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.25rem;
+    margin: 1.5rem 0;
+}
+
+@media (max-width: 576px) {
+    .page h1 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Keep the seven menu items on one line on tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .nav-links {
+        gap: 0.75rem;
+    }
+
+    .nav-link {
+        font-size: 0.82rem;
+        white-space: nowrap;
+    }
+}

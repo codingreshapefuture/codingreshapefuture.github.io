@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lộ trình tự học CNTT: Linux, Mạng, DevOps, Web, Bảo mật, AI | CRF</title>
+    <meta name="description" content="Sáu lộ trình tự học công nghệ thông tin miễn phí của CRF, xếp theo thứ tự từ nền tảng tới thực hành, kèm bài viết và bài tự kiểm cho từng hướng.">
+    <link rel="canonical" href="https://www.crfnetwork.com/lo-trinh/">
+    <meta name="google-adsense-account" content="ca-pub-2759895185543227">
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/style.css?v=1.3">
+</head>
+
+<body>
+    <!-- Floating Glass Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="/" class="logo-group"
+                style="display: flex; align-items: center; gap: 0.75rem; text-decoration: none;">
+                <img src="/icon.png" alt="CRF Logo" class="logo-img">
+                <div style="display: flex; flex-direction: column;">
+                    <span class="logo-text" style="font-size: 1.3rem; line-height: 1.1; letter-spacing: 0.5px;">CRF
+                        <span class="text-gradient">NETWORK</span></span>
+                    <span class="logo-sub"
+                        style="font-size: 0.65rem; color: var(--text-muted); font-weight: 500; border-left: none; padding-left: 0; text-transform: none; letter-spacing: normal;">Coding
+                        Reshape Future</span>
+                </div>
+            </a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="/" class="nav-link">Trang Chủ</a>
+                <a href="/#about" class="nav-link">Giới Thiệu</a>
+                <a href="/#ecosystem" class="nav-link">Hệ Sinh Thái</a>
+                <a href="/#manifesto" class="nav-link">Lời Ngỏ</a>
+                <a href="/#courses" class="nav-link">Khóa Học</a>
+                <a href="/lo-trinh/" class="nav-link active">Lộ Trình</a>
+                <a href="/#contact" class="nav-link">Đồng Hành</a>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container page">
+        <main>
+            <h1>Lộ trình tự học công nghệ thông tin</h1>
+            <p>Khó khăn của người mới thường không phải là thiếu tài liệu mà là không biết học cái gì trước. Trang này
+                sắp xếp các bài viết trên <a href="https://blog.crfnetwork.com/">blog CRF</a> thành sáu hướng, mỗi hướng
+                đi theo thứ tự từ nền tảng tới thực hành.</p>
+            <nav class="page-toc" aria-label="Các lộ trình">
+                <a href="#linux">Linux căn bản</a>
+                <a href="#mang">Mạng máy tính</a>
+                <a href="#devops">DevOps và Cloud</a>
+                <a href="#web">Phát triển và vận hành web</a>
+                <a href="#bao-mat">Bảo mật phòng thủ</a>
+                <a href="#ai">AI cho lập trình viên</a>
+            </nav>
+
+            <h2 id="chon-huong">Nên chọn hướng nào?</h2>
+            <ul>
+                <li><strong>Chưa biết gì về hệ thống:</strong> bắt đầu từ Linux, rồi tới Mạng.</li>
+                <li><strong>Thích làm sản phẩm nhìn thấy được:</strong> bắt đầu từ Web, học thêm Linux khi cần đưa web
+                    lên máy chủ.</li>
+                <li><strong>Đã là lập trình viên hoặc quản trị hệ thống:</strong> đi thẳng vào DevOps và Cloud.</li>
+                <li><strong>Muốn làm bảo mật:</strong> học Linux và Mạng trước. Khó bảo vệ một hệ thống khi chưa hiểu nó
+                    chạy thế nào.</li>
+            </ul>
+            <p>Dù chọn hướng nào, hãy học một lúc một hướng, làm lại từng ví dụ trên máy của mình và ghi chú bằng lời của
+                bạn. Mỗi lộ trình dưới đây kết thúc bằng một bài tự kiểm: làm được thì đi tiếp, chưa được thì quay lại
+                bước còn vướng.</p>
+
+            <h2 id="linux">Linux căn bản</h2>
+            <p>Phần lớn máy chủ web, container và dịch vụ cloud chạy trên Linux, nên đây là chỗ nên bắt đầu nếu bạn hướng tới hệ thống, DevOps hay bảo mật. Bạn chỉ cần một máy ảo Ubuntu hoặc WSL trên Windows để thực hành.</p>
+            <h3>1. Làm quen dòng lệnh</h3>
+            <p>Tập di chuyển thư mục, xem và sửa file, phân quyền, tìm kiếm bằng <code>grep</code> và <code>find</code>. Gõ lại từng lệnh thay vì chỉ đọc, vì dòng lệnh là kỹ năng tay.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/operating-system/windows/huong-dan-cai-dat-wsl-2-chay-song-song-linux-voi-windows/">Hướng dẫn cài đặt WSL 2 chạy song song Linux với Windows</a></li>
+                <li><a href="https://blog.crfnetwork.com/operating-system/linux/cac-lenh-linux-quan-trong-ma-tren-truong-khong-day-cho-ban/">Các lệnh Linux quan trọng mà trên trường không dạy cho bạn</a></li>
+            </ul>
+            <h3>2. Kết nối và cấu hình máy chủ</h3>
+            <p>Đăng nhập từ xa bằng SSH key thay cho mật khẩu, đặt IP tĩnh. Khi sửa cấu hình SSH hay mạng, luôn giữ một phiên đang mở để không tự khoá mình ở ngoài.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/operating-system/linux/huong-dan-cai-ssh-key-de-dang-nhap-remote-server-khong-can-mat-khau/">Hướng dẫn cài SSH Key để đăng nhập Remote Server không cần mật khẩu</a></li>
+                <li><a href="https://blog.crfnetwork.com/operating-system/linux/cau-hinh-chi-tiet-ve-ssh-server/">Cấu hình chi tiết về SSH Server</a></li>
+                <li><a href="https://blog.crfnetwork.com/operating-system/linux/tong-hop-cach-cau-hinh-card-mang-ip-tinh-tren-linux/">Tổng hợp cách cấu hình card mạng, IP tĩnh trên Linux</a></li>
+            </ul>
+            <h3>3. Tự động hoá và theo dõi</h3>
+            <p>Đặt lịch chạy cho việc lặp lại, rồi học cách đọc và xoay vòng log. Khi có sự cố, log là nơi đầu tiên cần xem.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/operating-system/linux/crontab-la-gi-huong-dan-lap-lich-tu-dong-tren-linux/">Crontab là gì? Hướng dẫn lập lịch tự động trên Linux</a></li>
+                <li><a href="https://blog.crfnetwork.com/operating-system/linux/tim-hieu-ve-quan-ly-log-rsyslog-tren-linux/">Tìm hiểu về quản lý Log – Rsyslog trên Linux</a></li>
+                <li><a href="https://blog.crfnetwork.com/operating-system/linux/logrotate-cong-cu-quan-ly-log-files-quan-trong-trong-linux/">LogRotate – Công cụ quản lý Log files quan trọng trong Linux</a></li>
+            </ul>
+            <p class="page-note"><strong>Tự kiểm:</strong> Bạn dựng được một máy chủ mới, đăng nhập bằng khoá, đặt lịch sao lưu hằng ngày và tìm được trong log vì sao một lần sao lưu bị lỗi.</p>
+
+            <h2 id="mang">Mạng máy tính</h2>
+            <p>Hiểu mạng giúp bạn trả lời câu hỏi hay gặp nhất khi có sự cố: gói tin dừng ở đâu? Hãy học theo đường đi của dữ liệu, từ máy của bạn ra tới máy chủ.</p>
+            <h3>1. Khái niệm nền</h3>
+            <p>Phân biệt địa chỉ IP và địa chỉ MAC, biết gói tin đi qua những đâu trên Internet, và khi nào dùng TCP hay UDP.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/network/networking/mang-la-gi-internet-dia-chi-ip-dia-chi-mac-la-gi/">Mạng là gì ? Internet, Địa chỉ IP, địa chỉ MAC là gì ?</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/networking/hanh-trinh-cua-mot-goi-tin-tren-internet/">Hành trình của một gói tin trên Internet</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/giao-thuc-tcp-va-udp-cach-du-lieu-di-chuyen/">Giao thức TCP và UDP: Cách dữ liệu di chuyển</a></li>
+            </ul>
+            <h3>2. Chia mạng và định tuyến</h3>
+            <p>Tập tính subnet bằng tay vài lần trước khi dùng công cụ. Sau đó học VLAN để tách các nhóm thiết bị và định tuyến để nối chúng lại.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/network/devops/dia-chi-ip-va-subnetting-nang-cao-thiet-ke-mang-hieu-qua/">Địa chỉ IP và Subnetting Nâng Cao: Thiết Kế Mạng Hiệu Quả</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/routing-va-switching-co-ban-hieu-cach-du-lieu-tim-duong/">Routing và Switching cơ bản: Hiểu cách dữ liệu tìm đường</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/toi-uu-ha-tang-mang-voi-vlan-phan-doan-mang-trong-devops/">Tối ưu hạ tầng mạng với VLAN: Phân đoạn mạng trong DevOps</a></li>
+            </ul>
+            <h3>3. Dịch vụ và kiểm soát truy cập</h3>
+            <p>DNS sai là nguyên nhân của rất nhiều lỗi trông giống như mất mạng. NAT và tường lửa quyết định ai được đi vào đâu.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/network/devops/dns-va-bi-mat-phan-giai-ten-mien-trong-devops/">DNS và bí mật phân giải Tên miền trong DevOps</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/nat-va-firewall-kiem-soat-luu-luong-mang/">NAT và Firewall: Kiểm soát lưu lượng mạng</a></li>
+            </ul>
+            <h3>4. Thực hành trên thiết bị giả lập</h3>
+            <p>Dựng một mô hình mạng nhỏ bằng EVE-NG để tập cấu hình mà không ảnh hưởng tới mạng thật.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/network/networking/huong-dan-cai-dat-eve-ng-de-gia-lap-he-thong-mang/">Hướng dẫn cài đặt EVE-ng để giả lập hệ thống mạng</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/networking/ccna-tong-hop-cac-lenh-cau-hinh-cisco-ios/">[CCNA] Tổng hợp các lệnh cấu hình Cisco IOS</a></li>
+            </ul>
+            <p class="page-note"><strong>Tự kiểm:</strong> Bạn chia được một dải mạng cho ba phòng ban, cho hai phòng thấy nhau, chặn phòng còn lại, và giải thích được vì sao cấu hình đó chạy.</p>
+
+            <h2 id="devops">DevOps và Cloud</h2>
+            <p>DevOps là cách đưa thay đổi lên hệ thống thật nhanh và an toàn, không phải danh sách công cụ. Nên học sau khi đã quen Linux và mạng. Hãy lấy một ứng dụng nhỏ của chính bạn làm ví dụ xuyên suốt.</p>
+            <h3>1. Đóng gói ứng dụng</h3>
+            <p>Viết Dockerfile cho ứng dụng của bạn, chạy thử, rồi tìm hiểu cách các container nói chuyện với nhau.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/operating-system/linux/huong-dan-cai-dat-docker-tren-ubuntu/">Hướng dẫn cài đặt Docker trên Ubuntu</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/tim-hieu-cach-tao-xay-dung-va-trien-khai-container-tren-docker/">Tìm hiểu cách tạo, xây dựng và triển khai container trên Docker</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/tim-hieu-ve-docker-networking-security/">Tìm hiểu về Docker Networking &amp; Security</a></li>
+            </ul>
+            <h3>2. Tự động kiểm thử và triển khai</h3>
+            <p>Mỗi lần đẩy mã lên thì tự chạy test, đạt mới triển khai. Bắt đầu từ một pipeline ngắn hai, ba bước là đủ.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/network/devops/tong-quan-ve-ci-cd-pipelines-jenkins/">Tổng quan về CI/CD Pipelines – Jenkins</a></li>
+            </ul>
+            <h3>3. Hạ tầng dạng mã</h3>
+            <p>Mô tả máy chủ bằng mã để dựng lại được và xem lại được lịch sử thay đổi. Terraform thường dùng để tạo hạ tầng, Ansible để cấu hình bên trong máy.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/network/devops/ansible-hay-terraform-sai-lam-giua-ranh-gioi-iac/">Ansible hay Terraform? Sai lầm giữa ranh giới IaC</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/lab-quan-ly-terraform-da-moi-truong-voi-terragrunt/">Lab: Quản lý Terraform đa môi trường với Terragrunt</a></li>
+            </ul>
+            <h3>4. Kubernetes, khi thật sự cần</h3>
+            <p>Một ứng dụng nhỏ trên một máy chủ thường chưa cần tới Kubernetes. Học nó khi bạn đã hiểu vấn đề mà nó giải quyết.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/network/devops/gioi-thieu-va-cai-dat-kubernetes-k8s/">Giới thiệu và cài đặt Kubernetes (K8s)</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/kubernetes-health-check-liveness-va-readiness/">Kubernetes Health check – Liveness và Readiness</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/kubernetes-autoscaling-pod-bang-hpa-va-keda/">Kubernetes Autoscaling sử dụng HPA và KEDA</a></li>
+            </ul>
+            <h3>5. Giám sát và phục hồi</h3>
+            <p>Biết hệ thống hỏng trước khi người dùng báo, và biết mất bao lâu để khôi phục. Bản sao lưu chưa từng khôi phục thử thì chưa thể tin được.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/network/devops/giai-phap-mo-rong-prometheus-trong-doanh-nghiep-xu-huong-giam-sat-hien-dai/">Giải pháp mở rộng Prometheus trong doanh nghiệp – Xu hướng giám sát hiện đại</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/tim-hieu-grafana-loki-la-gi-so-sanh-voi-elasticsearch/">Tìm hiểu Grafana Loki là gì? So sánh với Elasticsearch</a></li>
+                <li><a href="https://blog.crfnetwork.com/network/devops/rto-va-rpo-la-gi-khai-niem-can-biet-khi-trien-khai-backup/">RTO và RPO là gì? Khái niệm cần biết khi triển khai Backup</a></li>
+            </ul>
+            <p class="page-note"><strong>Tự kiểm:</strong> Bạn sửa một dòng mã, đẩy lên, thấy test tự chạy và bản mới lên máy chủ; sau đó xoá máy chủ và dựng lại được từ mã cùng bản sao lưu.</p>
+
+            <h2 id="web">Phát triển và vận hành web</h2>
+            <p>Làm được giao diện là một nửa công việc. Nửa còn lại là hiểu trình duyệt và máy chủ trao đổi gì với nhau, để biết vì sao trang chậm hoặc báo lỗi.</p>
+            <h3>1. Chọn ngôn ngữ và công cụ</h3>
+            <p>HTML, CSS và JavaScript là phần bắt buộc. Với phía máy chủ, chọn một ngôn ngữ rồi làm trọn một dự án, đừng đổi liên tục.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/coding/web-dev/nhung-ngon-ngu-lap-trinh-web-pho-bien-hien-nay/">Những ngôn ngữ lập trình web phổ biến hiện nay</a></li>
+                <li><a href="https://blog.crfnetwork.com/coding/program-thinking/mot-so-config-huu-ich-khi-lap-trinh-tren-visual-studio-code/">Một số config hữu ích khi lập trình trên Visual Studio Code</a></li>
+            </ul>
+            <h3>2. Hiểu HTTP</h3>
+            <p>Mở công cụ nhà phát triển của trình duyệt, xem từng yêu cầu, mã trạng thái và thời gian phản hồi. Đây là cách nhanh nhất để hiểu web.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/coding/web-dev/http-1-http-2-va-http-3-hanh-trinh-tien-hoa-cua-giao-thuc-web/">HTTP/1, HTTP/2 và HTTP/3 – Hành trình tiến hóa của giao thức web</a></li>
+            </ul>
+            <h3>3. Đưa web lên Internet</h3>
+            <p>Đặt Nginx phía trước ứng dụng để phục vụ file tĩnh, chuyển tiếp yêu cầu và bật HTTPS. Web tĩnh thì có thể dùng GitHub Pages.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/coding/web-dev/tim-hieu-ve-nginx-chi-tiet/">Tìm hiểu về Nginx chi tiết</a></li>
+                <li><a href="https://blog.crfnetwork.com/other/git-github/cau-hinh-ten-mien-tuy-chinh-cho-github-pages/">Cấu hình tên miền tùy chỉnh cho Github Pages (custom domain)</a></li>
+            </ul>
+            <p class="page-note"><strong>Tự kiểm:</strong> Bạn đưa được một trang web lên tên miền riêng có HTTPS và giải thích được từng bước từ lúc người dùng gõ địa chỉ tới lúc trang hiện ra.</p>
+
+            <h2 id="bao-mat">Bảo mật phòng thủ</h2>
+            <p>Phần này đi theo hướng phòng thủ: giữ tài khoản, máy và website của chính bạn an toàn. Chỉ kiểm tra những hệ thống mà bạn sở hữu hoặc được phép bằng văn bản.</p>
+            <h3>1. Bảo vệ tài khoản cá nhân</h3>
+            <p>Mỗi nơi một mật khẩu, dùng trình quản lý mật khẩu, bật xác thực hai lớp và biết nhận ra trang đăng nhập giả.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/security/sec-knowledge/mat-khau-dat-va-luu-the-nao-cho-dung/">Mật khẩu: đặt thế nào cho mạnh, lưu thế nào cho đúng</a></li>
+                <li><a href="https://blog.crfnetwork.com/security/sec-knowledge/cach-nhan-biet-trang-dang-nhap-gia-mao/">Cách nhận biết trang đăng nhập giả mạo</a></li>
+            </ul>
+            <h3>2. Hiểu các lỗi web thường gặp</h3>
+            <p>OWASP Top 10 là danh sách nhóm rủi ro phổ biến của ứng dụng web. Với mỗi nhóm, hãy tự hỏi mã của mình đang chặn nó ở đâu.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/security/sec-knowledge/owasp-la-gi-owasp-top-10-la-gi/">OWASP là gì? OWASP Top 10 là gì?</a></li>
+            </ul>
+            <h3>3. Gia cố máy chủ</h3>
+            <p>Tắt thứ không dùng, cập nhật đều, giới hạn truy cập và giữ log ở nơi kẻ xâm nhập không xoá được.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/security/sec-knowledge/gia-co-bao-mat-nginx/">Gia cố Nginx trước khi đưa web ra Internet</a></li>
+                <li><a href="https://blog.crfnetwork.com/security/sec-knowledge/bao-ve-nhat-ky-he-thong-windows-linux/">Giữ nhật ký hệ thống không bị xoá trên Windows và Linux</a></li>
+            </ul>
+            <h3>4. Học từ sự cố thật</h3>
+            <p>Đọc cách một sự cố được phát hiện, khoanh vùng và xử lý. Để ý thứ tự các bước hơn là tên công cụ.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/security/sec-knowledge/case-study-spear-phishing-nham-vao-fanpage-crf-nham-chiem-doat-group-300-000-thanh-vien/">Case study: Spear Phishing nhắm vào Fanpage CRF nhằm chiếm đoạt Group 300.000 thành viên</a></li>
+                <li><a href="https://blog.crfnetwork.com/security/sec-knowledge/case-study-xu-ly-ma-doc-tao-1-300-tai-khoan-administrator-tren-wordpress/">Case study: Xử lý mã độc tạo 1.300+ tài khoản Administrator trên WordPress</a></li>
+            </ul>
+            <p class="page-note"><strong>Tự kiểm:</strong> Bạn liệt kê được những gì đang mở ra Internet trên máy chủ của mình, giải thích vì sao từng thứ cần mở, và biết xem log ở đâu khi nghi có xâm nhập.</p>
+
+            <h2 id="ai">AI cho lập trình viên</h2>
+            <p>AI giúp viết mã nhanh hơn, nhưng bạn vẫn là người chịu trách nhiệm về kết quả. Hãy dùng nó ở phần mà bạn đủ sức kiểm tra lại, và không dán mật khẩu hay dữ liệu khách hàng vào công cụ bên ngoài.</p>
+            <h3>1. Nắm khái niệm</h3>
+            <p>Hiểu mô hình học từ dữ liệu ra sao thì mới biết vì sao nó trả lời sai một cách rất tự tin.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/other/ai/tim-hieu-ve-ai-ml-hoc-may-vs-hoc-nguoi/">Tìm hiểu về AI/ML – Học Máy vs Học Người</a></li>
+            </ul>
+            <h3>2. Viết yêu cầu rõ ràng</h3>
+            <p>Nêu bối cảnh, kết quả mong muốn và cách kiểm tra. Yêu cầu tốt giống một phiếu giao việc tốt.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/other/ai/blog-huong-dan-toi-uu-prompt-gemini-cai-thien-chat-luong-phan-hoi/">[Blog] Hướng dẫn tối ưu Prompt Gemini: Cải thiện chất lượng phản hồi</a></li>
+                <li><a href="https://blog.crfnetwork.com/blog/meo-toi-uu-token-cho-ai-coding-prompt-tieng-anh-va-spec-tieng-viet/">Mẹo Tối ưu Token cho AI Coding: Prompt Tiếng Anh và Spec Tiếng Việt</a></li>
+            </ul>
+            <h3>3. Chạy mô hình trên máy mình</h3>
+            <p>Phù hợp khi dữ liệu không được phép ra ngoài hoặc bạn muốn thử nghiệm mà không trả phí theo lượt gọi.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/other/ai/huong-dan-su-dung-ollama-day-du-chi-tiet/">Hướng dẫn sử dụng Ollama đầy đủ chi tiết</a></li>
+            </ul>
+            <h3>4. Xây ứng dụng</h3>
+            <p>Kết hợp mô hình với tài liệu của bạn, rồi thêm kiểm tra và giới hạn quyền trước khi cho nó tự làm việc.</p>
+            <ul>
+                <li><a href="https://blog.crfnetwork.com/other/ai/long-term-memory-cho-llms-su-dung-vector-store-n8n-va-qdrant/">Bộ nhớ dài hạn cho LLMs sử dụng Vector Store – N8n và Qdrant</a></li>
+                <li><a href="https://blog.crfnetwork.com/other/ai/harness-engineering-kien-truc-ai-agent-tin-cay-tren-production/">Harness Engineering: Kiến trúc AI Agent tin cậy trên Production</a></li>
+            </ul>
+            <p class="page-note"><strong>Tự kiểm:</strong> Bạn xây được một trợ lý trả lời theo tài liệu của mình, biết nó sai ở những câu nào và có bộ câu hỏi để kiểm lại sau mỗi lần sửa.</p>
+
+            <h2 id="hoi-dap">Khi bị vướng</h2>
+            <p>Hãy ghi lại ba thứ trước khi hỏi: bạn đang muốn làm gì, bạn đã gõ lệnh hay viết mã gì, và thông báo lỗi
+                nguyên văn. Nhiều khi viết xong bạn đã tự thấy lỗi. Nếu chưa, đăng câu hỏi vào nhóm
+                <a href="https://www.facebook.com/groups/itforbeginners">cộng đồng của CRF trên Facebook</a>, nhớ xoá mật
+                khẩu, khoá truy cập và địa chỉ máy chủ khỏi ảnh chụp.</p>
+            <p>Bạn thích học bằng video thì xem <a href="https://www.youtube.com/@CodingReshapeFuture/">kênh YouTube
+                    CRF</a>. Các khoá theo chủ đề nằm ở mục <a href="/#courses">Khóa Học</a>.</p>
+            <p class="page-note">Các bài viết được đăng ở nhiều thời điểm khác nhau. Phiên bản phần mềm trong bài có thể đã
+                cũ, hãy đối chiếu với tài liệu chính thức trước khi áp dụng lên hệ thống thật.</p>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo-text"
+                        style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+                        <img src="/icon.png" alt="CRF Logo" style="height: 30px; width: auto;">
+                        <span class="text-gradient"
+                            style="font-weight: 800; font-size: 1.4rem; letter-spacing: 0.5px;">CRF NETWORK</span>
+                    </div>
+                    <p style="margin-bottom: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">Coding Reshape
+                        Future Co. LTD</p>
+                    <p style="font-size: 0.88rem; line-height: 1.6;">Bệ phóng vững chắc nâng tầm thương hiệu cá nhân của
+                        các lập trình viên tài năng thông qua sức mạnh truyền thông cộng hưởng.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Liên Kết Nhanh</h3>
+                    <ul class="footer-links">
+                        <li><a href="/">Trang Chủ</a></li>
+                        <li><a href="/#about">Giới Thiệu</a></li>
+                        <li><a href="/#ecosystem">Hệ Sinh Thái</a></li>
+                        <li><a href="/#manifesto">Lời Ngỏ</a></li>
+                        <li><a href="/#courses">Khóa Học</a></li>
+                        <li><a href="/lo-trinh/">Lộ Trình Tự Học</a></li>
+                        <li><a href="/#contact">Đồng Hành</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Tài Nguyên</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://blog.crfnetwork.com/" target="_blank">Technical Blog</a></li>
+                        <li><a href="https://education.crfnetwork.com/" target="_blank">E-Learning Platform</a></li>
+                        <li><a href="https://github.com/codingreshapefuture/" target="_blank">GitHub</a></li>
+                        <li><a href="https://verify.crfnetwork.com/" target="_blank">Xác Thực Chứng Chỉ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Kết Nối Hợp Tác</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;"><i class="fa-solid fa-envelope"
+                            style="color: var(--primary); margin-right: 0.5rem;"></i> <a
+                            href="mailto:marketting@crfnetwork.com">marketting@crfnetwork.com</a></p>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;"><i class="fa-solid fa-phone"
+                            style="color: var(--primary); margin-right: 0.5rem;"></i> (+84) 967 56 3080</p>
+                    <p style="font-size: 0.9rem; margin-bottom: 1.5rem;"><i class="fa-solid fa-location-dot"
+                            style="color: var(--primary); margin-right: 0.5rem;"></i> 52 P. Hai Bà Trưng, Hoàn Kiếm, Hà
+                        Nội</p>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/codingreshapefuture/" target="_blank"
+                            class="team-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@CodingReshapeFuture/" target="_blank"
+                            class="team-social-icon"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@codingreshapefuture/" target="_blank"
+                            class="team-social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/company/codingreshapefuture/" target="_blank"
+                            class="team-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Copyright by CRF. All rights reserved.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
+                    <a href="/privacy-policy/" style="color: var(--text-muted); text-decoration: none;">Chính sách
+                        quyền riêng tư</a>
+                    <a href="https://www.crfnetwork.com/" target="_blank"
+                        style="color: var(--text-muted); text-decoration: none;">Coding Reshape Future Co. LTD</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/app.js"></script>
+</body>
+
+</html>
