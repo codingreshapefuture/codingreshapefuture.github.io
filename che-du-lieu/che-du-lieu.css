@@ -1,0 +1,109 @@
+/* Công cụ che dữ liệu: dùng biến màu của style.css */
+.cdl-warning {
+    border: 1px solid rgba(250, 204, 21, 0.35);
+    background: rgba(250, 204, 21, 0.06);
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem;
+    margin: 1.25rem 0;
+    color: var(--text-primary);
+}
+
+.cdl-types {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 0.5rem 1rem;
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.cdl-types legend {
+    padding: 0 0.4rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.cdl-type {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.cdl-type input {
+    flex-shrink: 0;
+    width: 1rem;
+    height: 1rem;
+    margin-top: 0.2rem;
+    accent-color: var(--primary);
+}
+
+.cdl-type code {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.cdl-label {
+    display: block;
+    margin: 1.25rem 0 0.5rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.form-textarea.cdl-area {
+    min-height: 200px;
+    resize: vertical;
+    font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+.cdl-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0.75rem 0 0.5rem;
+}
+
+.cdl-actions .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+}
+
+.cdl-status {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+.page details {
+    margin: 1rem 0;
+}
+
+.page details summary {
+    cursor: pointer;
+    color: var(--text-primary);
+}
+
+.cdl-table {
+    width: 100%;
+    margin-top: 0.75rem;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+}
+
+.cdl-table th,
+.cdl-table td {
+    padding: 0.45rem 0.6rem;
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.cdl-table th {
+    color: var(--text-primary);
+}

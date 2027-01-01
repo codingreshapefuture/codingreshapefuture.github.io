@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Trang không được gọi mạng: connect-src 'none', chỉ chạy script của chính trang -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+    <title>Che dữ liệu nhạy cảm trước khi dán vào AI | CRF</title>
+    <meta name="description"
+        content="Công cụ miễn phí che email, số điện thoại, CCCD, số thẻ, IP, JWT, API key, private key và mật khẩu trước khi dán vào ChatGPT, Claude, Gemini. Chạy ngay trong trình duyệt, không gửi nội dung đi đâu.">
+    <link rel="canonical" href="https://www.crfnetwork.com/che-du-lieu/">
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/style.css?v=1.4">
+    <link rel="stylesheet" href="/che-du-lieu/che-du-lieu.css?v=1">
+</head>
+
+<body>
+    <!-- Floating Glass Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="/" class="logo-group"
+                style="display: flex; align-items: center; gap: 0.75rem; text-decoration: none;">
+                <img src="/icon.png" alt="CRF Logo" class="logo-img">
+                <div style="display: flex; flex-direction: column;">
+                    <span class="logo-text" style="font-size: 1.3rem; line-height: 1.1; letter-spacing: 0.5px;">CRF
+                        <span class="text-gradient">NETWORK</span></span>
+                    <span class="logo-sub"
+                        style="font-size: 0.65rem; color: var(--text-muted); font-weight: 500; border-left: none; padding-left: 0; text-transform: none; letter-spacing: normal;">Coding
+                        Reshape Future</span>
+                </div>
+            </a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="/" class="nav-link">Trang Chủ</a>
+                <a href="/#about" class="nav-link">Giới Thiệu</a>
+                <a href="/#ecosystem" class="nav-link">Hệ Sinh Thái</a>
+                <a href="/#manifesto" class="nav-link">Lời Ngỏ</a>
+                <a href="/#courses" class="nav-link">Khóa Học</a>
+                <a href="/lo-trinh/" class="nav-link">Lộ Trình</a>
+                <a href="/#contact" class="nav-link">Đồng Hành</a>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container page">
+        <main>
+            <h1>Che dữ liệu nhạy cảm trước khi dán vào AI</h1>
+            <p>Dán log, cấu hình hay email vào ô dưới. Công cụ thay email, số điện thoại, CCCD, số thẻ, IP, token, khoá
+                và mật khẩu bằng nhãn như <code>[EMAIL_1]</code>. Cùng một giá trị luôn nhận cùng một nhãn, nên AI vẫn
+                hiểu đâu là cùng một người, cùng một máy. Khi AI trả lời, dán câu trả lời vào phần khôi phục để đổi nhãn
+                về giá trị thật.</p>
+
+            <p class="cdl-warning"><strong>Công cụ có thể sót.</strong> Nó chỉ nhận ra các mẫu quen thuộc, không hiểu
+                nội dung. Hãy đọc lại bản đã che trước khi dán vào AI. Tên người, địa chỉ, tên công ty, số tài khoản
+                ngân hàng và mật khẩu viết trong câu văn sẽ không được che.</p>
+
+            <p class="page-note">Mọi xử lý chạy ngay trong trình duyệt của bạn. Trang không gửi nội dung đi đâu, không
+                lưu lại, và bị chặn gọi mạng bằng Content-Security-Policy. Đóng tab là bảng nhãn mất theo.</p>
+
+            <fieldset class="cdl-types" id="cdl-types">
+                <legend>Loại dữ liệu cần che</legend>
+            </fieldset>
+
+            <label class="cdl-label" for="cdl-input">1. Văn bản gốc</label>
+            <textarea class="form-textarea cdl-area" id="cdl-input" spellcheck="false" autocomplete="off"
+                placeholder="Dán văn bản cần che vào đây"></textarea>
+
+            <label class="cdl-label" for="cdl-output">2. Bản đã che, đọc lại rồi mới dán vào AI</label>
+            <textarea class="form-textarea cdl-area" id="cdl-output" readonly spellcheck="false"></textarea>
+            <p class="cdl-status" id="cdl-summary" aria-live="polite"></p>
+            <div class="cdl-actions">
+                <button type="button" class="btn btn-primary" id="cdl-copy"><i class="fa-regular fa-copy"></i> Chép bản
+                    đã che</button>
+                <button type="button" class="btn btn-secondary" id="cdl-clear"><i class="fa-solid fa-eraser"></i> Xoá
+                    hết</button>
+                <span class="cdl-status" id="cdl-copy-status" aria-live="polite"></span>
+            </div>
+
+            <details>
+                <summary>Bảng đối chiếu nhãn (<span id="cdl-map-count">0</span>)</summary>
+                <table class="cdl-table">
+                    <thead>
+                        <tr>
+                            <th>Nhãn</th>
+                            <th>Loại</th>
+                            <th>Giá trị gốc</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cdl-table-body"></tbody>
+                </table>
+            </details>
+
+            <h2>Khôi phục từ nhãn</h2>
+            <p>Dán câu trả lời của AI vào đây. Các nhãn có trong bảng đối chiếu ở trên sẽ được đổi lại thành giá trị
+                gốc.</p>
+            <label class="cdl-label" for="cdl-answer">3. Câu trả lời của AI</label>
+            <textarea class="form-textarea cdl-area" id="cdl-answer" spellcheck="false" autocomplete="off"
+                placeholder="Ví dụ: Hãy gửi email tới [EMAIL_1] và chặn [IP_2]"></textarea>
+            <label class="cdl-label" for="cdl-restored">4. Bản đã khôi phục</label>
+            <textarea class="form-textarea cdl-area" id="cdl-restored" readonly spellcheck="false"></textarea>
+            <div class="cdl-actions">
+                <button type="button" class="btn btn-primary" id="cdl-copy-restored"><i class="fa-regular fa-copy"></i>
+                    Chép bản đã khôi phục</button>
+                <span class="cdl-status" id="cdl-restore-status" aria-live="polite"></span>
+            </div>
+
+            <h2>Công cụ nhận ra những gì</h2>
+            <ul>
+                <li><strong>Email</strong>: dạng <code>ten@ten-mien.vn</code>. Tên file như <code>logo@2x.png</code>
+                    được bỏ qua.</li>
+                <li><strong>Số điện thoại Việt Nam</strong>: di động và cố định, viết <code>09xx</code>,
+                    <code>+84</code>, <code>(+84)</code>, có hay không có dấu cách, chấm, gạch. Cùng một số viết khác
+                    nhau vẫn chung một nhãn.</li>
+                <li><strong>CCCD</strong>: 12 số, 3 số đầu là mã tỉnh, thành hợp lệ. Chưa che CMND 9 số.</li>
+                <li><strong>Số thẻ</strong>: 13 đến 19 số, liền hoặc chia nhóm, phải qua kiểm tra Luhn và có đầu số
+                    của Visa, Mastercard, Amex, JCB, UnionPay hoặc Napas.</li>
+                <li><strong>IP</strong>: IPv4 và IPv6. Số phiên bản như <code>1.2.3</code> được bỏ qua.</li>
+                <li><strong>JWT</strong>, <strong>private key</strong> (khối <code>-----BEGIN ... PRIVATE KEY-----</code>)
+                    và <strong>API key</strong> của GitHub, GitLab, OpenAI, Anthropic, AWS, Google, Slack, Stripe, npm,
+                    Hugging Face, bot Telegram.</li>
+                <li><strong>Mật khẩu trong chuỗi kết nối</strong>: <code>postgres://user:mat-khau@host</code>,
+                    <code>Password=...;</code>, <code>pwd=</code>, <code>DB_PASSWORD=</code>.</li>
+            </ul>
+            <p>Nhãn chỉ có ý nghĩa với bảng đối chiếu của lần che hiện tại. Sửa văn bản gốc hay đổi loại cần che thì
+                bảng được làm lại từ đầu.</p>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo-text"
+                        style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+                        <img src="/icon.png" alt="CRF Logo" style="height: 30px; width: auto;">
+                        <span class="text-gradient"
+                            style="font-weight: 800; font-size: 1.4rem; letter-spacing: 0.5px;">CRF NETWORK</span>
+                    </div>
+                    <p style="margin-bottom: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">Coding Reshape
+                        Future Co. LTD</p>
+                    <p style="font-size: 0.88rem; line-height: 1.6;">Bệ phóng vững chắc nâng tầm thương hiệu cá nhân của
+                        các lập trình viên tài năng thông qua sức mạnh truyền thông cộng hưởng.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Liên Kết Nhanh</h3>
+                    <ul class="footer-links">
+                        <li><a href="/">Trang Chủ</a></li>
+                        <li><a href="/#about">Giới Thiệu</a></li>
+                        <li><a href="/#ecosystem">Hệ Sinh Thái</a></li>
+                        <li><a href="/#manifesto">Lời Ngỏ</a></li>
+                        <li><a href="/#courses">Khóa Học</a></li>
+                        <li><a href="/lo-trinh/">Lộ Trình Tự Học</a></li>
+                        <li><a href="/#contact">Đồng Hành</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Tài Nguyên</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://blog.crfnetwork.com/" target="_blank">Technical Blog</a></li>
+                        <li><a href="https://education.crfnetwork.com/" target="_blank">E-Learning Platform</a></li>
+                        <li><a href="https://github.com/codingreshapefuture/" target="_blank">GitHub</a></li>
+                        <li><a href="https://verify.crfnetwork.com/" target="_blank">Xác Thực Chứng Chỉ</a></li>
+                        <li><a href="/what-ai-sees/">What AI Sees (English)</a></li>
+                        <li><a href="/che-du-lieu/">Che Dữ Liệu Trước Khi Dán AI</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Kết Nối Hợp Tác</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;"><i class="fa-solid fa-envelope"
+                            style="color: var(--primary); margin-right: 0.5rem;"></i> <a
+                            href="mailto:marketting@crfnetwork.com">marketting@crfnetwork.com</a></p>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;"><i class="fa-solid fa-phone"
+                            style="color: var(--primary); margin-right: 0.5rem;"></i> (+84) 967 56 3080</p>
+                    <p style="font-size: 0.9rem; margin-bottom: 1.5rem;"><i class="fa-solid fa-location-dot"
+                            style="color: var(--primary); margin-right: 0.5rem;"></i> 52 P. Hai Bà Trưng, Hoàn Kiếm, Hà
+                        Nội</p>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/codingreshapefuture/" target="_blank"
+                            class="team-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@CodingReshapeFuture/" target="_blank"
+                            class="team-social-icon"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@codingreshapefuture/" target="_blank"
+                            class="team-social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/company/codingreshapefuture/" target="_blank"
+                            class="team-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Copyright by CRF. All rights reserved.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
+                    <a href="/privacy-policy/" style="color: var(--text-muted); text-decoration: none;">Chính sách
+                        quyền riêng tư</a>
+                    <a href="https://www.crfnetwork.com/" target="_blank"
+                        style="color: var(--text-muted); text-decoration: none;">Coding Reshape Future Co. LTD</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/che-du-lieu/redact.js?v=1"></script>
+    <script src="/che-du-lieu/ui.js?v=1"></script>
+    <script src="/app.js?v=1.4"></script>
+</body>
+
+</html>
