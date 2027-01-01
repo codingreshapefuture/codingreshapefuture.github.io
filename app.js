@@ -163,7 +163,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 `Lĩnh vực: ${field}`,
                 '',
                 'Chia sẻ:',
-                message
+                message,
+                '',
+                // Lưu lại lần đồng ý ngay trong email: nội dung và bản chính sách đang áp dụng
+                'Tôi đồng ý để CRF dùng thông tin trên để trả lời và trao đổi về việc hợp tác, theo https://www.crfnetwork.com/privacy-policy/'
             ].join('\n');
 
             // Hand the request to the visitor's mail client, pre-addressed to CRF

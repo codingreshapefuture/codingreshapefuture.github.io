@@ -1029,6 +1029,30 @@ header {
     text-underline-offset: 2px;
 }
 
+.form-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.85rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+.form-consent input {
+    flex-shrink: 0;
+    width: 1.1rem;
+    height: 1.1rem;
+    margin-top: 0.1rem;
+}
+
+.form-consent a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
 .form-status {
     display: none;
     margin-top: 1rem;
